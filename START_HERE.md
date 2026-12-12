@@ -13,13 +13,18 @@ One place to begin. Then jump to **any topic**.
 
 ---
 
-## 2. Suggested first lesson
+## 2. Refresh rules in 15 minutes (optional but powerful)
+
+👉 **[revision/QUICK_REFRESH.html](./revision/QUICK_REFRESH.html)** — DO / DON’T / numbers / traps  
+(Markdown twin: [QUICK_REFRESH.md](./revision/QUICK_REFRESH.md))
+
+## 3. Suggested first lesson
 
 👉 **[01. Priority rules at junctions](./study/01_Right_of_way__Priority_rules_at_junctions.md)**
 
 ---
 
-## 3. Fast path topics (click)
+## 4. Fast path topics (click)
 
 ### Right of way
 
