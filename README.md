@@ -22,6 +22,7 @@ Method: [HOW_TO_REVISE.md](./HOW_TO_REVISE.md)
 |------|-----|
 | **[revision/QUICK_REFRESH.html](./revision/QUICK_REFRESH.html)** | Nice DO / DON’T guide — open in browser, print or save PDF |
 | **[revision/QUICK_REFRESH.md](./revision/QUICK_REFRESH.md)** | Same text on GitHub |
+| **[revision/Driving_Theory_Quick_Refresh.pdf](./revision/Driving_Theory_Quick_Refresh.pdf)** | Printable PDF |
 
 ---
 

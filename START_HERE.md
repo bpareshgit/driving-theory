@@ -16,7 +16,7 @@ One place to begin. Then jump to **any topic**.
 ## 2. Refresh rules in 15 minutes (optional but powerful)
 
 👉 **[revision/QUICK_REFRESH.html](./revision/QUICK_REFRESH.html)** — DO / DON’T / numbers / traps  
-(Markdown twin: [QUICK_REFRESH.md](./revision/QUICK_REFRESH.md))
+(Markdown: [QUICK_REFRESH.md](./revision/QUICK_REFRESH.md) · PDF: [Driving_Theory_Quick_Refresh.pdf](./revision/Driving_Theory_Quick_Refresh.pdf))
 
 ## 3. Suggested first lesson
 
