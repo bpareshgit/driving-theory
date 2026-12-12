@@ -17,7 +17,7 @@ One place to begin. Then jump to **any topic**.
 
 👉 **[revision/QUICK_REFRESH.html](./revision/QUICK_REFRESH.html)** — DO / DON’T / traps  
 👉 **[revision/NUMBERS_TO_MEMORISE.html](./revision/NUMBERS_TO_MEMORISE.html)** — **all metres / loads / times**  
-(Markdown: [QUICK_REFRESH.md](./revision/QUICK_REFRESH.md) · [NUMBERS_TO_MEMORISE.md](./revision/NUMBERS_TO_MEMORISE.md) · [PDF](./revision/Driving_Theory_Quick_Refresh.pdf))
+(Markdown: [QUICK_REFRESH.md](./revision/QUICK_REFRESH.md) · [NUMBERS_TO_MEMORISE.md](./revision/NUMBERS_TO_MEMORISE.md) · PDFs: [Quick Refresh](./revision/Driving_Theory_Quick_Refresh.pdf) · [Numbers](./revision/Numbers_to_Memorise_Driving_Theory.pdf))
 
 ## 3. Suggested first lesson
 

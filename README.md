@@ -23,6 +23,7 @@ Method: [HOW_TO_REVISE.md](./HOW_TO_REVISE.md)
 | **[revision/QUICK_REFRESH.html](./revision/QUICK_REFRESH.html)** | DO / DON’T guide — browser / print |
 | **[revision/NUMBERS_TO_MEMORISE.html](./revision/NUMBERS_TO_MEMORISE.html)** | **Numbers only** — parking distances, load projections, gaps… |
 | **[revision/Driving_Theory_Quick_Refresh.pdf](./revision/Driving_Theory_Quick_Refresh.pdf)** | Quick Refresh PDF |
+| **[revision/Numbers_to_Memorise_Driving_Theory.pdf](./revision/Numbers_to_Memorise_Driving_Theory.pdf)** | Numbers sheet PDF |
 
 ---
 
