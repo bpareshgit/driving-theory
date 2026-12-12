@@ -1,42 +1,19 @@
-# 1.1 Right of way — Priority rules at junctions
+# 1. Right of way — Priority rules at junctions
 
 | | |
 |---|---|
-| **Path** | [Start](../START_HERE.md) → [Roadmap](./00_ROADMAP.md) → **1.1 (this file)** |
-| **Next** | Say **`next`** in chat for **1.2** (special situations), then tick 1.1 on the roadmap |
-| **Questions** | 54 · pictures embedded · no Points / licence lines |
+| **Path** | [Start](../START_HERE.md) → [All topics](../README.md#all-topics-click-any) → [Roadmap](./00_ROADMAP.md) → **1 (this file)** |
+| **Topic** | Right of way |
+| **Questions** | 54 · pictures embedded where available · no Points / licences |
+| **Section** | Fast path (class B) |
 
 ---
 
-## How to use this file
+## How to use
 
-1. Read **The rule** below once.  
-2. For each question: look at the picture → choose answers → then reveal **Correct**.  
-3. At the end: write 2 traps → open [roadmap](./00_ROADMAP.md) → tick **1.1**.
-
----
-
-## The rule (short)
-
-- No signs → **right before left**.
-- Driveway / traffic-calmed area / sunken kerb / farm–forest track → **give way to everyone**.
-- Priority signs beat the default; left-turners yield to oncoming traffic.
-- Unclear → wait, observe, agree.
-
----
-
-## 1.3.01-053
-
-**You want to turn right into a priority road. What must you look out for?**
-
-**Options:**
-- A. Vehicles coming from the left and from the right
-- B. For cyclists and pedestrians alongside you to the right or behind you
-- C. Only for vehicles coming from the left
-
-**Correct:**
-- A. Vehicles coming from the left and from the right
-- B. For cyclists and pedestrians alongside you to the right or behind you
+1. Cover **Correct**, answer with the picture if shown.
+2. At the end, tick this item on the [roadmap](./00_ROADMAP.md).
+3. Lost? → [START_HERE.md](../START_HERE.md)
 
 ---
 
@@ -82,6 +59,21 @@
 
 ---
 
+## 1.3.01-053
+
+**You want to turn right into a priority road. What must you look out for?**
+
+**Options:**
+- A. Vehicles coming from the left and from the right
+- B. For cyclists and pedestrians alongside you to the right or behind you
+- C. Only for vehicles coming from the left
+
+**Correct:**
+- A. Vehicles coming from the left and from the right
+- B. For cyclists and pedestrians alongside you to the right or behind you
+
+---
+
 ## 1.3.01-119
 
 **You would like to cross over a priority road. The view to both sides is very restricted due to parked vehicles. What should you do?**
@@ -93,135 +85,6 @@
 
 **Correct:**
 - A. I carefully ease my way into the junction
-
----
-
-## 1.3.01-059-M
-
-**Who has priority?**
-
-![Question 1.3.01-059-M](../images/1_3_01-059-M.png)
-
-**Options:**
-- A. Me
-- B. [The red car]
-- C. [The green tractor]
-
-**Correct:**
-- A. Me
-
----
-
-## 1.3.01-039-M
-
-**Who has priority here?**
-
-![Question 1.3.01-039-M](../images/1_3_01-039-M.png)
-
-**Options:**
-- A. The electric scooter
-- B. [The red truck]
-- C. Me
-
-**Correct:**
-- A. The electric scooter
-
----
-
-## 1.3.01-101-M
-
-**Who is required to wait?**
-
-![Question 1.3.01-101-M](../images/1_3_01-101-M.png)
-
-**Options:**
-- A. [The car that] is exiting the dirt track
-- B. I have to wait
-
-**Correct:**
-- A. [The car that] is exiting the dirt track
-
----
-
-## 1.3.01-051-M
-
-**What is the correct conduct?**
-
-![Question 1.3.01-051-M](../images/1_3_01-051-M.png)
-
-**Options:**
-- A. I let the tram through
-- B. I let [the tractor] turn
-- C. I drive first
-
-**Correct:**
-- A. I let the tram through
-
----
-
-## 1.3.01-035-M
-
-**What is the right thing to do?**
-
-![Question 1.3.01-035-M](../images/1_3_01-035-M.png)
-
-**Options:**
-- A. I give way to the [green car]
-- B. I turn left before the [green car]
-- C. I have to allow the [red car] to pass
-
-**Correct:**
-- A. I give way to the [green car]
-
----
-
-## 1.3.01-038-M
-
-**What is the right thing to do?**
-
-![Question 1.3.01-038-M](../images/1_3_01-038-M.png)
-
-**Options:**
-- A. I have to give way to the motorcycle
-- B. I have to give way to the [blue car]
-- C. I may drive out before the [blue car]
-
-**Correct:**
-- A. I have to give way to the motorcycle
-- B. I have to give way to the [blue car]
-
----
-
-## 1.3.01-060-M
-
-**What is the right thing to do?**
-
-![Question 1.3.01-060-M](../images/1_3_01-060-M.png)
-
-**Options:**
-- A. I have to indicate
-- B. The [yellow] car has to wait
-- C. I have to wait
-
-**Correct:**
-- A. I have to indicate
-- B. The [yellow] car has to wait
-
----
-
-## 1.3.01-058-M
-
-**What is correct in this situation?**
-
-![Question 1.3.01-058-M](../images/1_3_01-058-M.png)
-
-**Options:**
-- A. I have to allow [the motorbike] the right of way
-- B. [The motorbike] has to wait
-- C. I have to signal a left-turn
-
-**Correct:**
-- A. I have to allow [the motorbike] the right of way
 
 ---
 
@@ -326,6 +189,104 @@
 
 ---
 
+## 1.3.01-034-M
+
+**What is the right course of action here?**
+
+![Question 1.3.01-034-M](../images/1_3_01-034-M.png)
+
+**Options:**
+- A. I allow [the yellow vehicle] to pass through
+- B. I take the turn ahead of the [yellow vehicle]
+- C. I take the turn ahead of the [red] car
+
+**Correct:**
+- A. I allow [the yellow vehicle] to pass through
+
+---
+
+## 1.3.01-035-M
+
+**What is the right thing to do?**
+
+![Question 1.3.01-035-M](../images/1_3_01-035-M.png)
+
+**Options:**
+- A. I give way to the [green car]
+- B. I turn left before the [green car]
+- C. I have to allow the [red car] to pass
+
+**Correct:**
+- A. I give way to the [green car]
+
+---
+
+## 1.3.01-038-M
+
+**What is the right thing to do?**
+
+![Question 1.3.01-038-M](../images/1_3_01-038-M.png)
+
+**Options:**
+- A. I have to give way to the motorcycle
+- B. I have to give way to the [blue car]
+- C. I may drive out before the [blue car]
+
+**Correct:**
+- A. I have to give way to the motorcycle
+- B. I have to give way to the [blue car]
+
+---
+
+## 1.3.01-039-M
+
+**Who has priority here?**
+
+![Question 1.3.01-039-M](../images/1_3_01-039-M.png)
+
+**Options:**
+- A. The electric scooter
+- B. [The red truck]
+- C. Me
+
+**Correct:**
+- A. The electric scooter
+
+---
+
+## 1.3.01-040-M
+
+**What is the right course of action here?**
+
+![Question 1.3.01-040-M](../images/1_3_01-040-M.png)
+
+**Options:**
+- A. The [green] car may proceed ahead of the [red] car
+- B. I may proceed ahead of the [red] car
+- C. I may proceed ahead of the [green] car
+
+**Correct:**
+- A. The [green] car may proceed ahead of the [red] car
+
+---
+
+## 1.3.01-041-M
+
+**What is the right course of action here?**
+
+![Question 1.3.01-041-M](../images/1_3_01-041-M.png)
+
+**Options:**
+- A. I may proceed ahead of the [red car]
+- B. [The yellow car] may proceed ahead of the [red car]
+- C. I may proceed ahead of the [yellow car]
+
+**Correct:**
+- A. I may proceed ahead of the [red car]
+- B. [The yellow car] may proceed ahead of the [red car]
+
+---
+
 ## 1.3.01-042-M
 
 **What is the right course of action?**
@@ -343,6 +304,56 @@
 
 ---
 
+## 1.3.01-043-M
+
+**What is the right course of action here?**
+
+![Question 1.3.01-043-M](../images/1_3_01-043-M.png)
+
+**Options:**
+- A. The motorbike may proceed ahead of the [yellow car]
+- B. I may proceed ahead of the [yellow car]
+- C. I may proceed ahead of the [motorbike]
+
+**Correct:**
+- A. The motorbike may proceed ahead of the [yellow car]
+- B. I may proceed ahead of the [yellow car]
+
+---
+
+## 1.3.01-044-M
+
+**What is the right course of action here?**
+
+![Question 1.3.01-044-M](../images/1_3_01-044-M.png)
+
+**Options:**
+- A. I may be the first to proceed
+- B. I have to allow [the red car] to turn
+- C. I have to allow [the cyclist] to pass through
+
+**Correct:**
+- A. I may be the first to proceed
+
+---
+
+## 1.3.01-045-M
+
+**What is the right course of action here?**
+
+![Question 1.3.01-045-M](../images/1_3_01-045-M.png)
+
+**Options:**
+- A. I have to allow the [yellow car] to pass through
+- B. I have to allow the [blue truck] to pass through
+- C. I may proceed before the [yellow car]
+
+**Correct:**
+- A. I have to allow the [yellow car] to pass through
+- B. I have to allow the [blue truck] to pass through
+
+---
+
 ## 1.3.01-046-M
 
 **What is the right course of action?**
@@ -355,6 +366,23 @@
 
 **Correct:**
 - A. I may drive through
+
+---
+
+## 1.3.01-047-M
+
+**What is the right course of action here?**
+
+![Question 1.3.01-047-M](../images/1_3_01-047-M.png)
+
+**Options:**
+- A. - allow [the blue car] to pass through
+- B. - stop on the stop line
+- C. - allow [the red car] to pass through
+
+**Correct:**
+- A. - allow [the blue car] to pass through
+- B. - stop on the stop line
 
 ---
 
@@ -403,6 +431,22 @@
 
 **Correct:**
 - A. I may drive through
+
+---
+
+## 1.3.01-051-M
+
+**What is the correct conduct?**
+
+![Question 1.3.01-051-M](../images/1_3_01-051-M.png)
+
+**Options:**
+- A. I let the tram through
+- B. I let [the tractor] turn
+- C. I drive first
+
+**Correct:**
+- A. I let the tram through
 
 ---
 
@@ -473,6 +517,70 @@
 
 ---
 
+## 1.3.01-058-M
+
+**What is correct in this situation?**
+
+![Question 1.3.01-058-M](../images/1_3_01-058-M.png)
+
+**Options:**
+- A. I have to allow [the motorbike] the right of way
+- B. [The motorbike] has to wait
+- C. I have to signal a left-turn
+
+**Correct:**
+- A. I have to allow [the motorbike] the right of way
+
+---
+
+## 1.3.01-059-M
+
+**Who has priority?**
+
+![Question 1.3.01-059-M](../images/1_3_01-059-M.png)
+
+**Options:**
+- A. Me
+- B. [The red car]
+- C. [The green tractor]
+
+**Correct:**
+- A. Me
+
+---
+
+## 1.3.01-060-M
+
+**What is the right thing to do?**
+
+![Question 1.3.01-060-M](../images/1_3_01-060-M.png)
+
+**Options:**
+- A. I have to indicate
+- B. The [yellow] car has to wait
+- C. I have to wait
+
+**Correct:**
+- A. I have to indicate
+- B. The [yellow] car has to wait
+
+---
+
+## 1.3.01-101-M
+
+**Who is required to wait?**
+
+![Question 1.3.01-101-M](../images/1_3_01-101-M.png)
+
+**Options:**
+- A. [The car that] is exiting the dirt track
+- B. I have to wait
+
+**Correct:**
+- A. [The car that] is exiting the dirt track
+
+---
+
 ## 1.3.01-103-M
 
 **What is the right course of action?**
@@ -482,6 +590,21 @@
 **Options:**
 - A. I have to wait
 - B. [The motorbike] is obliged to wait
+
+**Correct:**
+- A. I have to wait
+
+---
+
+## 1.3.01-112
+
+**You want to turn left. Who is required to wait?**
+
+![Question 1.3.01-112](../images/1_3_01-112.png)
+
+**Options:**
+- A. I have to wait
+- B. The blue vehicle has to wait
 
 **Correct:**
 - A. I have to wait
@@ -697,19 +820,19 @@
 
 ---
 
-## 1.3.01-130-M
+## 1.3.01-127-M
 
-**Which is correct in this situation?**
+**In what sequence may each continue driving?**
 
-![Question 1.3.01-130-M](../images/1_3_01-130-M.png)
+![Question 1.3.01-127-M](../images/1_3_01-127-M.png)
 
 **Options:**
-- A. I have to wait
-- B. [The blue car] has to wait
-- C. I have to reach an understanding with the driver of the [blue car]
+- A. [The cyclist], me, [the yellow car]
+- B. [The cyclist], [the yellow car], me
+- C. Me, [the cyclist], [the yellow car]
 
 **Correct:**
-- A. I have to wait
+- A. [The cyclist], me, [the yellow car]
 
 ---
 
@@ -729,122 +852,6 @@
 
 ---
 
-## 1.3.01-034-M
-
-**What is the right course of action here?**
-
-![Question 1.3.01-034-M](../images/1_3_01-034-M.png)
-
-**Options:**
-- A. I allow [the yellow vehicle] to pass through
-- B. I take the turn ahead of the [yellow vehicle]
-- C. I take the turn ahead of the [red] car
-
-**Correct:**
-- A. I allow [the yellow vehicle] to pass through
-
----
-
-## 1.3.01-040-M
-
-**What is the right course of action here?**
-
-![Question 1.3.01-040-M](../images/1_3_01-040-M.png)
-
-**Options:**
-- A. The [green] car may proceed ahead of the [red] car
-- B. I may proceed ahead of the [red] car
-- C. I may proceed ahead of the [green] car
-
-**Correct:**
-- A. The [green] car may proceed ahead of the [red] car
-
----
-
-## 1.3.01-041-M
-
-**What is the right course of action here?**
-
-![Question 1.3.01-041-M](../images/1_3_01-041-M.png)
-
-**Options:**
-- A. I may proceed ahead of the [red car]
-- B. [The yellow car] may proceed ahead of the [red car]
-- C. I may proceed ahead of the [yellow car]
-
-**Correct:**
-- A. I may proceed ahead of the [red car]
-- B. [The yellow car] may proceed ahead of the [red car]
-
----
-
-## 1.3.01-043-M
-
-**What is the right course of action here?**
-
-![Question 1.3.01-043-M](../images/1_3_01-043-M.png)
-
-**Options:**
-- A. The motorbike may proceed ahead of the [yellow car]
-- B. I may proceed ahead of the [yellow car]
-- C. I may proceed ahead of the [motorbike]
-
-**Correct:**
-- A. The motorbike may proceed ahead of the [yellow car]
-- B. I may proceed ahead of the [yellow car]
-
----
-
-## 1.3.01-044-M
-
-**What is the right course of action here?**
-
-![Question 1.3.01-044-M](../images/1_3_01-044-M.png)
-
-**Options:**
-- A. I may be the first to proceed
-- B. I have to allow [the red car] to turn
-- C. I have to allow [the cyclist] to pass through
-
-**Correct:**
-- A. I may be the first to proceed
-
----
-
-## 1.3.01-045-M
-
-**What is the right course of action here?**
-
-![Question 1.3.01-045-M](../images/1_3_01-045-M.png)
-
-**Options:**
-- A. I have to allow the [yellow car] to pass through
-- B. I have to allow the [blue truck] to pass through
-- C. I may proceed before the [yellow car]
-
-**Correct:**
-- A. I have to allow the [yellow car] to pass through
-- B. I have to allow the [blue truck] to pass through
-
----
-
-## 1.3.01-047-M
-
-**What is the right course of action here?**
-
-![Question 1.3.01-047-M](../images/1_3_01-047-M.png)
-
-**Options:**
-- A. - allow [the blue car] to pass through
-- B. - stop on the stop line
-- C. - allow [the red car] to pass through
-
-**Correct:**
-- A. - allow [the blue car] to pass through
-- B. - stop on the stop line
-
----
-
 ## 1.3.01-129-M
 
 **What is the right course of action here?**
@@ -861,41 +868,26 @@
 
 ---
 
-## 1.3.01-127-M
+## 1.3.01-130-M
 
-**In what sequence may each continue driving?**
+**Which is correct in this situation?**
 
-![Question 1.3.01-127-M](../images/1_3_01-127-M.png)
-
-**Options:**
-- A. [The cyclist], me, [the yellow car]
-- B. [The cyclist], [the yellow car], me
-- C. Me, [the cyclist], [the yellow car]
-
-**Correct:**
-- A. [The cyclist], me, [the yellow car]
-
----
-
-## 1.3.01-112
-
-**You want to turn left. Who is required to wait?**
-
-![Question 1.3.01-112](../images/1_3_01-112.png)
+![Question 1.3.01-130-M](../images/1_3_01-130-M.png)
 
 **Options:**
 - A. I have to wait
-- B. The blue vehicle has to wait
+- B. [The blue car] has to wait
+- C. I have to reach an understanding with the driver of the [blue car]
 
 **Correct:**
 - A. I have to wait
 
 ---
 
-## End of 1.1
+## End of lesson 1
 
-| Done? | Action |
-|-------|--------|
-| Yes | Tick **1.1** on [00_ROADMAP.md](./00_ROADMAP.md) |
-| Next | Say **`next`** in chat → lesson **1.2** (Priority in special situations) |
-| Lost | Go to [START_HERE.md](../START_HERE.md) |
+| | |
+|---|---|
+| Done | Tick **1** on [00_ROADMAP.md](./00_ROADMAP.md) |
+| Index | [All topics on main page](../README.md#all-topics-click-any) |
+| Home | [START_HERE.md](../START_HERE.md) |
