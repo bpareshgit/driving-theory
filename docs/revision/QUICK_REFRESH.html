@@ -1,0 +1,565 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Driving Theory — Quick Refresh</title>
+<style>
+  :root {
+    --ink: #15202b;
+    --muted: #5a6a78;
+    --line: #d7dee5;
+    --paper: #f7f9fb;
+    --card: #ffffff;
+    --do: #0b6e4f;
+    --do-bg: #e7f6ef;
+    --dont: #9b2226;
+    --dont-bg: #fceeed;
+    --accent: #1d4e89;
+    --chip: #e8eef5;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    font-family: "Source Serif 4", "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+    color: var(--ink);
+    background:
+      radial-gradient(1200px 500px at 10% -10%, #e4eef8 0%, transparent 55%),
+      radial-gradient(900px 400px at 100% 0%, #e8f3ec 0%, transparent 50%),
+      var(--paper);
+    line-height: 1.55;
+  }
+  .wrap { max-width: 820px; margin: 0 auto; padding: 2rem 1.25rem 4rem; }
+  header.hero {
+    padding: 1.75rem 1.5rem;
+    border: 1px solid var(--line);
+    border-radius: 18px;
+    background: var(--card);
+    box-shadow: 0 10px 30px rgba(21,32,43,.05);
+    margin-bottom: 1.5rem;
+  }
+  .eyebrow {
+    font-family: "DM Sans", "Avenir Next", "Segoe UI", sans-serif;
+    font-size: .75rem;
+    letter-spacing: .12em;
+    text-transform: uppercase;
+    color: var(--accent);
+    font-weight: 700;
+    margin: 0 0 .5rem;
+  }
+  h1 {
+    font-size: clamp(1.8rem, 4vw, 2.4rem);
+    line-height: 1.15;
+    margin: 0 0 .75rem;
+    letter-spacing: -0.02em;
+  }
+  .lead { color: var(--muted); margin: 0; font-size: 1.05rem; }
+  nav.toc {
+    display: flex; flex-wrap: wrap; gap: .5rem;
+    margin: 1.25rem 0 0;
+    font-family: "DM Sans", "Avenir Next", "Segoe UI", sans-serif;
+  }
+  nav.toc a {
+    text-decoration: none;
+    color: var(--ink);
+    background: var(--chip);
+    border: 1px solid var(--line);
+    border-radius: 999px;
+    padding: .35rem .7rem;
+    font-size: .82rem;
+    font-weight: 600;
+  }
+  nav.toc a:hover { border-color: var(--accent); color: var(--accent); }
+  .howto {
+    margin: 1rem 0 1.75rem;
+    padding: 1rem 1.15rem;
+    border-left: 4px solid var(--accent);
+    background: #eef3f9;
+    border-radius: 0 12px 12px 0;
+    font-family: "DM Sans", "Avenir Next", "Segoe UI", sans-serif;
+    font-size: .95rem;
+  }
+  section.topic {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 16px;
+    padding: 1.25rem 1.25rem 1.4rem;
+    margin: 0 0 1rem;
+  }
+  section.topic h2 {
+    margin: 0 0 .35rem;
+    font-size: 1.35rem;
+    letter-spacing: -0.01em;
+  }
+  .short {
+    color: var(--muted);
+    margin: 0 0 1rem;
+    font-size: .98rem;
+  }
+  .grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: .75rem;
+  }
+  @media (max-width: 700px) { .grid { grid-template-columns: 1fr; } }
+  .box {
+    border-radius: 12px;
+    padding: .85rem 1rem;
+    font-family: "DM Sans", "Avenir Next", "Segoe UI", sans-serif;
+    font-size: .92rem;
+  }
+  .box h3 {
+    margin: 0 0 .55rem;
+    font-size: .78rem;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+  }
+  .do { background: var(--do-bg); color: var(--ink); border: 1px solid #b7e0cc; }
+  .do h3 { color: var(--do); }
+  .dont { background: var(--dont-bg); color: var(--ink); border: 1px solid #f0c2c4; }
+  .dont h3 { color: var(--dont); }
+  .box ul { margin: 0; padding-left: 1.1rem; }
+  .box li { margin: .28rem 0; }
+  .nums, .traps, .mem {
+    margin-top: .85rem;
+    font-family: "DM Sans", "Avenir Next", "Segoe UI", sans-serif;
+    font-size: .92rem;
+  }
+  .nums h3, .traps h3, .mem h3 {
+    margin: 0 0 .45rem;
+    font-size: .78rem;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+    color: var(--accent);
+  }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: .9rem;
+  }
+  th, td {
+    border: 1px solid var(--line);
+    padding: .45rem .55rem;
+    text-align: left;
+    vertical-align: top;
+  }
+  th { background: #eef3f9; }
+  .mem p {
+    margin: 0;
+    padding: .7rem .85rem;
+    background: #f3f1ea;
+    border-radius: 10px;
+    font-weight: 600;
+  }
+  .links { margin: .7rem 0 0; font-size: .85rem; color: var(--muted); }
+  .links a { color: var(--accent); }
+  .checklist {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 16px;
+    padding: 1.25rem;
+    margin-top: 1.25rem;
+  }
+  .checklist h2 { margin-top: 0; }
+  .checklist ol { font-family: "DM Sans", "Avenir Next", "Segoe UI", sans-serif; }
+  .checklist li { margin: .45rem 0; }
+  footer {
+    margin-top: 1.5rem;
+    color: var(--muted);
+    font-family: "DM Sans", "Avenir Next", "Segoe UI", sans-serif;
+    font-size: .85rem;
+  }
+  .print {
+    font-family: "DM Sans", "Avenir Next", "Segoe UI", sans-serif;
+    margin: 1rem 0 0;
+  }
+  .print button {
+    background: var(--ink);
+    color: white;
+    border: 0;
+    border-radius: 999px;
+    padding: .55rem 1rem;
+    font-weight: 700;
+    cursor: pointer;
+  }
+  @media print {
+    body { background: white; }
+    .print, nav.toc { display: none; }
+    section.topic, header.hero, .checklist { break-inside: avoid; box-shadow: none; }
+    .wrap { max-width: none; padding: 0; }
+  }
+</style>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@500;700&family=Source+Serif+4:opsz,wght@8..60,500;8..60,700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="wrap">
+    <header class="hero">
+      <p class="eyebrow">Class B · German theory exam</p>
+      <h1>Quick Refresh</h1>
+      <p class="lead">What to do · what not to do · numbers · traps. Skim one topic in a few minutes before practice or the night before the exam.</p>
+      <div class="print"><button type="button" onclick="window.print()">Print / Save as PDF</button></div>
+      <nav class="toc" aria-label="Topics">
+        <a href="#right-of-way">Right of way</a>
+        <a href="#speed">Speed</a>
+        <a href="#distance">Distance</a>
+        <a href="#overtaking">Overtaking</a>
+        <a href="#pedestrians">Pedestrians</a>
+        <a href="#alcohol">Alcohol</a>
+        <a href="#parking">Parking</a>
+        <a href="#motorway">Motorway</a>
+        <a href="#railway">Railway</a>
+        <a href="#lights">Lights / police</a>
+        <a href="#signs">Signs</a>
+        <a href="#checklist">60-second checklist</a>
+      </nav>
+    </header>
+
+    <div class="howto">
+      <strong>How to use:</strong> read DO / DON’T first. Check numbers. Only open the full lesson if a trap still feels fuzzy.
+      Full picture lessons live in the <a href="../README.md#all-topics-click-any">topic index</a>.
+    </div>
+
+    <!-- 1 -->
+    <section class="topic" id="right-of-way">
+      <h2>1. Right of way</h2>
+      <p class="short">Signs beat everything. Follow a priority road → usually go. No signs → <strong>right before left</strong>. Left-turners wait for oncoming traffic.</p>
+      <div class="grid">
+        <div class="box do">
+          <h3>Do</h3>
+          <ul>
+            <li>Read signs first (priority road / next junction / give way / stop)</li>
+            <li>Unsigned junction → give way from the <strong>right</strong></li>
+            <li>Turning left → wait for oncoming vehicles / cyclists</li>
+            <li>Unclear → wait, watch, agree</li>
+            <li>Joining a priority road → check both sides + bikes/pedestrians</li>
+          </ul>
+        </div>
+        <div class="box dont">
+          <h3>Don’t</h3>
+          <ul>
+            <li>Use right-before-left from driveway / calmed zone / sunken kerb / farm–forest track</li>
+            <li>Leave a bending priority road and expect to beat someone who stays on it</li>
+            <li>Assume “going straight” = priority</li>
+            <li>Rush when view is blocked — ease forward</li>
+          </ul>
+        </div>
+      </div>
+      <div class="traps">
+        <h3>Traps</h3>
+        <table>
+          <tr><th>Looks like</th><th>Actually</th></tr>
+          <tr><td>“Where does right before left apply?”</td><td>Only unsigned <strong>crossroads / junctions</strong></td></tr>
+          <tr><td>Roads in a circle</td><td>Only a <strong>signed roundabout</strong> works that way</td></tr>
+          <tr><td>You beat a car on your left</td><td>You may still wait for an <strong>oncoming cyclist</strong></td></tr>
+        </table>
+      </div>
+      <div class="mem"><h3>Memory</h3><p>Signs → follow priority road → right before left → left yields to oncoming. Outsiders give way to everyone.</p></div>
+      <p class="links">Practice: <a href="../study/01_Right_of_way__Priority_rules_at_junctions.md">01 junctions</a> · <a href="../study/02_Right_of_way__Priority_in_special_situations.md">02 special</a></p>
+    </section>
+
+    <!-- 2 -->
+    <section class="topic" id="speed">
+      <h2>2. Speed &amp; braking</h2>
+      <p class="short">Drive so you can stop in the distance you can see. Weather and fog force lower speed. Know the thumb rules.</p>
+      <div class="grid">
+        <div class="box do">
+          <h3>Do</h3>
+          <ul>
+            <li>Match speed to view, weather, traffic, road</li>
+            <li>Fog with ~50 m view → about <strong>50 km/h</strong></li>
+            <li>Brake early; anticipate</li>
+          </ul>
+        </div>
+        <div class="box dont">
+          <h3>Don’t</h3>
+          <ul>
+            <li>Keep high speed in fog or heavy rain</li>
+            <li>Mix up reaction / braking / stopping distance</li>
+            <li>Wait until the last moment to brake</li>
+          </ul>
+        </div>
+      </div>
+      <div class="nums">
+        <h3>Numbers</h3>
+        <table>
+          <tr><th>Thing</th><th>Thumb rule</th></tr>
+          <tr><td>Reaction (~1 s)</td><td>speed÷10 × 3 (metres)</td></tr>
+          <tr><td>Normal braking</td><td>(speed÷10)²</td></tr>
+          <tr><td>Stopping</td><td>reaction + braking</td></tr>
+          <tr><td>Evasive braking</td><td>normal braking ÷ 2</td></tr>
+          <tr><td>50 km/h example</td><td>~15 + 25 = ~40 m stop</td></tr>
+          <tr><td>100 km/h example</td><td>~30 + 100 = ~130 m stop</td></tr>
+        </table>
+      </div>
+      <div class="mem"><h3>Memory</h3><p>See it → stop in it. Fog 50 m ≈ 50 km/h.</p></div>
+      <p class="links">Practice: <a href="../study/03_Speed_braking_distance__Speed_rules_and_limits.md">03–06 speed lessons</a></p>
+    </section>
+
+    <!-- 3 -->
+    <section class="topic" id="distance">
+      <h2>3. Following distance</h2>
+      <p class="short">Enough gap to react. Town ≈ 15 m / 3 cars. Outside ≈ half the speedometer in metres — or 2 seconds.</p>
+      <div class="grid">
+        <div class="box do">
+          <h3>Do</h3>
+          <ul>
+            <li>½ speedo in metres (100 → ~50 m)</li>
+            <li>~50 km/h in town → ~15 m / 3 lengths</li>
+            <li>Use a 2-second gap when unsure</li>
+            <li>Increase gap in rain, fog, night, fatigue</li>
+          </ul>
+        </div>
+        <div class="box dont">
+          <h3>Don’t</h3>
+          <ul>
+            <li>Tailgate because “everyone else does”</li>
+            <li>Forget longer gaps for long / heavy vehicles</li>
+          </ul>
+        </div>
+      </div>
+      <div class="mem"><h3>Memory</h3><p>Half the needle · or two seconds · more when it’s bad.</p></div>
+      <p class="links">Practice: <a href="../study/04_Speed_braking_distance__Safe_following_distance.md">04 distance</a></p>
+    </section>
+
+    <!-- 4 -->
+    <section class="topic" id="overtaking">
+      <h2>4. Overtaking</h2>
+      <p class="short">Only when you can see, pass, and return without forcing anyone into danger.</p>
+      <div class="grid">
+        <div class="box do">
+          <h3>Do</h3>
+          <ul>
+            <li>Mirrors + blind spot + oncoming + side roads</li>
+            <li>Signal, pass promptly, return with space</li>
+            <li>Abort early if it turns unsafe</li>
+          </ul>
+        </div>
+        <div class="box dont">
+          <h3>Don’t</h3>
+          <ul>
+            <li>Overtake on crests, blind bends, or poor view</li>
+            <li>Squeeze past cyclists</li>
+            <li>Force others to brake hard for your pass</li>
+          </ul>
+        </div>
+      </div>
+      <div class="mem"><h3>Memory</h3><p>No clear return space = no overtaking.</p></div>
+      <p class="links">Practice: <a href="../study/07_Overtaking_passing__When_overtaking_is_dangerous.md">07–09 overtaking</a></p>
+    </section>
+
+    <!-- 5 -->
+    <section class="topic" id="pedestrians">
+      <h2>5. Pedestrians &amp; cyclists</h2>
+      <p class="short">Expect sudden moves. When turning, check the side and behind. Children are unpredictable.</p>
+      <div class="grid">
+        <div class="box do">
+          <h3>Do</h3>
+          <ul>
+            <li>Slow near schools, buses, parked cars</li>
+            <li>Shoulder-check cycle paths when turning</li>
+            <li>Give real space when passing bikes</li>
+          </ul>
+        </div>
+        <div class="box dont">
+          <h3>Don’t</h3>
+          <ul>
+            <li>Assume they saw you</li>
+            <li>Overtake just before a crossing</li>
+            <li>Use the horn to clear a crossing</li>
+          </ul>
+        </div>
+      </div>
+      <div class="mem"><h3>Memory</h3><p>Turn = check for bikes. Children = anything can happen.</p></div>
+      <p class="links">Practice: <a href="../study/10_Pedestrians_cyclists__Behaviour_towards_pedestrians.md">10–13</a></p>
+    </section>
+
+    <!-- 6 -->
+    <section class="topic" id="alcohol">
+      <h2>6. Alcohol, drugs &amp; medication</h2>
+      <p class="short">Impairment starts early. Under 21 and probation drivers: <strong>no alcohol</strong>.</p>
+      <div class="grid">
+        <div class="box do">
+          <h3>Do</h3>
+          <ul>
+            <li>Plan a sober way home</li>
+            <li>Check medication warnings</li>
+            <li>Allow long wait after drinking (exam: ~1.0‰ ≈ 10 hours)</li>
+          </ul>
+        </div>
+        <div class="box dont">
+          <h3>Don’t</h3>
+          <ul>
+            <li>Drive under 21 / on probation after any alcohol</li>
+            <li>Trust “I feel fine”</li>
+            <li>Mix alcohol with drugs or medicine</li>
+          </ul>
+        </div>
+      </div>
+      <div class="nums">
+        <h3>Numbers</h3>
+        <table>
+          <tr><th>Who</th><th>Rule</th></tr>
+          <tr><td>Under 21</td><td><strong>0.0</strong> — not allowed</td></tr>
+          <tr><td>Probation period</td><td><strong>0.0</strong> — not allowed</td></tr>
+          <tr><td>1.0‰ (exam thumb)</td><td>about <strong>10 hours</strong> to clear</td></tr>
+        </table>
+      </div>
+      <div class="mem"><h3>Memory</h3><p>Under 21 / probation = zero. Feeling fine ≠ fit to drive.</p></div>
+      <p class="links">Practice: <a href="../study/14_Alcohol_drugs_medication__Alcohol_drugs_and_medication.md">14 alcohol</a></p>
+    </section>
+
+    <!-- 7 -->
+    <section class="topic" id="parking">
+      <h2>7. Parking &amp; stopping</h2>
+      <p class="short">Stopping is not parking. Never block view, crossings, or emergency access.</p>
+      <div class="grid">
+        <div class="box do">
+          <h3>Do</h3>
+          <ul>
+            <li>Obey discs, zones, and signs</li>
+            <li>Keep junctions / crossings / driveways usable</li>
+            <li>Secure the car on slopes</li>
+          </ul>
+        </div>
+        <div class="box dont">
+          <h3>Don’t</h3>
+          <ul>
+            <li>Park where you hide signs or a crossing</li>
+            <li>Block cycle lanes / pavements unless allowed</li>
+            <li>Misuse bus stops or keep-clear markings</li>
+          </ul>
+        </div>
+      </div>
+      <div class="mem"><h3>Memory</h3><p>If someone needs that space to see or pass — don’t take it.</p></div>
+      <p class="links">Practice: <a href="../study/15_Parking_stopping__Where_you_may_stop_or_park.md">15–18</a></p>
+    </section>
+
+    <!-- 8 -->
+    <section class="topic" id="motorway">
+      <h2>8. Motorway</h2>
+      <p class="short">Mirror–signal–gap. Keep right except when overtaking. Hard shoulder = emergency only.</p>
+      <div class="grid">
+        <div class="box do">
+          <h3>Do</h3>
+          <ul>
+            <li>Match speed on the slip road, then merge into a gap</li>
+            <li>Overtake left; return right</li>
+            <li>Breakdown: hazards, leave if safe, triangle, stand safe</li>
+          </ul>
+        </div>
+        <div class="box dont">
+          <h3>Don’t</h3>
+          <ul>
+            <li>Stop on the carriageway for non-emergencies</li>
+            <li>Reverse or drive against traffic</li>
+            <li>Use the hard shoulder as an extra lane</li>
+          </ul>
+        </div>
+      </div>
+      <div class="mem"><h3>Memory</h3><p>Join with speed + gap. Break down → warn, leave, stay safe.</p></div>
+      <p class="links">Practice: <a href="../study/19_Motorway__Motorway_rules.md">19–21</a></p>
+    </section>
+
+    <!-- 9 -->
+    <section class="topic" id="railway">
+      <h2>9. Railway crossings</h2>
+      <p class="short">Never race a train. Lights/barriers mean stop. Never queue on the rails.</p>
+      <div class="grid">
+        <div class="box do">
+          <h3>Do</h3>
+          <ul>
+            <li>Approach ready to stop before the tracks</li>
+            <li>Obey lights, barriers, signs</li>
+            <li>Only cross when there is space <strong>beyond</strong> the tracks</li>
+          </ul>
+        </div>
+        <div class="box dont">
+          <h3>Don’t</h3>
+          <ul>
+            <li>Drive around barriers</li>
+            <li>Stop on the rails in a jam</li>
+            <li>Stall through hesitation on the crossing</li>
+          </ul>
+        </div>
+      </div>
+      <div class="mem"><h3>Memory</h3><p>Queue? Stay off the rails. Barriers down = stop.</p></div>
+      <p class="links">Practice: <a href="../study/22_Railway_crossings__Level_crossings.md">22 railway</a></p>
+    </section>
+
+    <!-- 10 -->
+    <section class="topic" id="lights">
+      <h2>10. Traffic lights &amp; police</h2>
+      <p class="short">Officer signals beat lights and signs. Amber = stop if you can safely.</p>
+      <div class="grid">
+        <div class="box do">
+          <h3>Do</h3>
+          <ul>
+            <li>Follow the officer even if the light is green</li>
+            <li>On amber: stop unless too close to stop safely</li>
+            <li>Flashing amber / outage → priority rules apply</li>
+          </ul>
+        </div>
+        <div class="box dont">
+          <h3>Don’t</h3>
+          <ul>
+            <li>Creep over the stop line on red</li>
+            <li>Ignore police directions that contradict a sign</li>
+          </ul>
+        </div>
+      </div>
+      <div class="mem"><h3>Memory</h3><p>Police wins. Amber = stop if you can.</p></div>
+      <p class="links">Practice: <a href="../study/23_Traffic_lights_police_signals__Traffic_lights.md">23–24</a></p>
+    </section>
+
+    <!-- 11 -->
+    <section class="topic" id="signs">
+      <h2>11. Traffic signs</h2>
+      <p class="short">Learn families, not 200 isolated pictures.</p>
+      <div class="grid">
+        <div class="box do">
+          <h3>Do</h3>
+          <ul>
+            <li>Triangle = danger → slow / expect</li>
+            <li>Round red ring = prohibition</li>
+            <li>Blue disc = requirement</li>
+            <li>Priority signs override right-before-left</li>
+          </ul>
+        </div>
+        <div class="box dont">
+          <h3>Don’t</h3>
+          <ul>
+            <li>Memorise art and forget the action</li>
+            <li>Confuse “priority road” (continues) with “priority at next junction” (once)</li>
+          </ul>
+        </div>
+      </div>
+      <div class="mem"><h3>Memory</h3><p>Shape family → what must I do now?</p></div>
+      <p class="links">Practice: <a href="../study/25_Traffic_signs_road_markings__Regulatory_signs.md">25–28</a></p>
+    </section>
+
+    <section class="checklist" id="checklist">
+      <h2>60-second checklist</h2>
+      <ol>
+        <li><strong>Priority:</strong> signs → follow priority road → right before left → left yields to oncoming · outsiders yield to all</li>
+        <li><strong>Speed:</strong> stop within sight · fog 50/50 · know thumb rules</li>
+        <li><strong>Gap:</strong> ½ speedo or 2 seconds · more when bad</li>
+        <li><strong>Overtake:</strong> only with view + return space</li>
+        <li><strong>People:</strong> kids &amp; bikes surprise you · check when turning</li>
+        <li><strong>Alcohol:</strong> under 21 / probation = 0.0</li>
+        <li><strong>Motorway:</strong> merge with speed · hard shoulder = emergency</li>
+        <li><strong>Rails:</strong> never on tracks · never around barriers</li>
+        <li><strong>Lights/police:</strong> officer wins · amber = stop if you can</li>
+      </ol>
+    </section>
+
+    <footer>
+      Markdown twin: <a href="./QUICK_REFRESH.md">QUICK_REFRESH.md</a> ·
+      Start: <a href="../START_HERE.md">START_HERE.md</a> ·
+      Study rules marked as exam thumb-rules from the question bank where numbers appear; behaviour rules summarised for revision speed.
+    </footer>
+  </div>
+</body>
+</html>
