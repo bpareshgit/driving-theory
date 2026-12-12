@@ -2,22 +2,24 @@
 
 | | |
 |---|---|
-| **Path** | [Start](../START_HERE.md) → [All topics](../README.md#all-topics-click-any) → [Roadmap](./00_ROADMAP.md) → **2 (this file)** |
-| **Topic** | Right of way |
-| **Questions** | 2 · pictures embedded where available · no Points / licences |
+| **Path** | [Start](../START_HERE.md) → [All topics](../README.md#all-topics-click-any) → [Roadmap](./00_ROADMAP.md) → **2** |
+| **Questions** | 2 · **similar questions grouped** · pictures where available |
 | **Section** | Fast path (class B) |
 
----
-
-## How to use
-
-1. Cover **Correct**, answer with the picture if shown.
-2. At the end, tick this item on the [roadmap](./00_ROADMAP.md).
-3. Lost? → [START_HERE.md](../START_HERE.md)
+> Look-alike questions sit next to each other (same rule, different wording or picture) so you can compare answers quickly.
 
 ---
 
-## 1.2.11-109
+## Sets in this lesson
+
+1. **Wait, Left Turn, Junction** — 1 Q
+2. **Priority, Children** — 1 Q
+
+---
+
+## Set 1: Wait, Left Turn, Junction (1)
+
+### 1.2.11-109
 
 **In what instances may you not enter a junction, even though you have right of way?**
 
@@ -32,7 +34,9 @@
 
 ---
 
-## 2.1.07-118-M
+## Set 2: Priority, Children (1)
+
+### 2.1.07-118-M
 
 **You want to remain on the priority road. What must you anticipate now?**
 
@@ -54,5 +58,4 @@
 | | |
 |---|---|
 | Done | Tick **2** on [00_ROADMAP.md](./00_ROADMAP.md) |
-| Index | [All topics on main page](../README.md#all-topics-click-any) |
-| Home | [START_HERE.md](../START_HERE.md) |
+| Index | [All topics](../README.md#all-topics-click-any) |

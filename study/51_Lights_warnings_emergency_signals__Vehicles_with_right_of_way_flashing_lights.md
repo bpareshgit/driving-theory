@@ -2,22 +2,23 @@
 
 | | |
 |---|---|
-| **Path** | [Start](../START_HERE.md) → [All topics](../README.md#all-topics-click-any) → [Roadmap](./00_ROADMAP.md) → **51 (this file)** |
-| **Topic** | Lights, warnings & emergency signals |
-| **Questions** | 1 · pictures embedded where available · no Points / licences |
+| **Path** | [Start](../START_HERE.md) → [All topics](../README.md#all-topics-click-any) → [Roadmap](./00_ROADMAP.md) → **51** |
+| **Questions** | 1 · **similar questions grouped** · pictures where available |
 | **Section** | Later / optional |
 
----
-
-## How to use
-
-1. Cover **Correct**, answer with the picture if shown.
-2. At the end, tick this item on the [roadmap](./00_ROADMAP.md).
-3. Lost? → [START_HERE.md](../START_HERE.md)
+> Look-alike questions sit next to each other (same rule, different wording or picture) so you can compare answers quickly.
 
 ---
 
-## 2.2.38-101
+## Sets in this lesson
+
+1. **All** — 1 Q
+
+---
+
+## Set 1: All (1)
+
+### 2.2.38-101
 
 **A vehicle with flashing blue lights and siren sounding is approaching you from the rear. What is the right course of action now?**
 
@@ -39,5 +40,4 @@
 | | |
 |---|---|
 | Done | Tick **51** on [00_ROADMAP.md](./00_ROADMAP.md) |
-| Index | [All topics on main page](../README.md#all-topics-click-any) |
-| Home | [START_HERE.md](../START_HERE.md) |
+| Index | [All topics](../README.md#all-topics-click-any) |

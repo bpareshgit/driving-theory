@@ -2,68 +2,24 @@
 
 | | |
 |---|---|
-| **Path** | [Start](../START_HERE.md) → [All topics](../README.md#all-topics-click-any) → [Roadmap](./00_ROADMAP.md) → **50 (this file)** |
-| **Topic** | Lights, warnings & emergency signals |
-| **Questions** | 6 · pictures embedded where available · no Points / licences |
+| **Path** | [Start](../START_HERE.md) → [All topics](../README.md#all-topics-click-any) → [Roadmap](./00_ROADMAP.md) → **50** |
+| **Questions** | 6 · **similar questions grouped** · pictures where available |
 | **Section** | Later / optional |
 
----
-
-## How to use
-
-1. Cover **Correct**, answer with the picture if shown.
-2. At the end, tick this item on the [roadmap](./00_ROADMAP.md).
-3. Lost? → [START_HERE.md](../START_HERE.md)
+> Look-alike questions sit next to each other (same rule, different wording or picture) so you can compare answers quickly.
 
 ---
 
-## 1.2.38-001
+## Sets in this lesson
 
-**A vehicle with flashing blue light and siren is approaching. What do you do?**
-
-**Options:**
-- A. Clear the way for the vehicle
-- B. Drive carefully onto the pavement if necessary
-- C. At all events, brake hard and stop
-
-**Correct:**
-- A. Clear the way for the vehicle
-- B. Drive carefully onto the pavement if necessary
+1. **Flashing, Blue, Mean** — 5 Q
+2. **Hear, Siren, Questions** — 1 Q
 
 ---
 
-## 1.2.38-002
+## Set 1: Flashing, Blue, Mean (5)
 
-**You hear a siren. Which questions must you ask yourself?**
-
-**Options:**
-- A. Where is the emergency vehicle coming from?
-- B. Could I obstruct the emergency vehicle?
-- C. Is this vehicle allowed to use a siren at all?
-
-**Correct:**
-- A. Where is the emergency vehicle coming from?
-- B. Could I obstruct the emergency vehicle?
-
----
-
-## 1.2.38-003
-
-**What can a flashing amber light on a vehicle be a warning for?**
-
-**Options:**
-- A. For dangers at roadworks or the scene of an accident
-- B. For an exceptionally wide vehicle
-- C. For a large transport proceeding at low speed
-
-**Correct:**
-- A. For dangers at roadworks or the scene of an accident
-- B. For an exceptionally wide vehicle
-- C. For a large transport proceeding at low speed
-
----
-
-## 1.2.38-101
+### 1.2.38-101
 
 **What does it mean when the flashing blue light of a vehicle is switched on but not the siren?**
 
@@ -78,7 +34,22 @@
 
 ---
 
-## 1.2.38-102
+### 1.2.38-001
+
+**A vehicle with flashing blue light and siren is approaching. What do you do?**
+
+**Options:**
+- A. Clear the way for the vehicle
+- B. Drive carefully onto the pavement if necessary
+- C. At all events, brake hard and stop
+
+**Correct:**
+- A. Clear the way for the vehicle
+- B. Drive carefully onto the pavement if necessary
+
+---
+
+### 1.2.38-102
 
 **What can a flashing blue light (without siren) mean?**
 
@@ -93,7 +64,7 @@
 
 ---
 
-## 1.2.38-104
+### 1.2.38-104
 
 **You are being followed by an ambulance with its blue lights flashing and siren sounding. What should you do?**
 
@@ -109,10 +80,42 @@
 
 ---
 
+### 1.2.38-003
+
+**What can a flashing amber light on a vehicle be a warning for?**
+
+**Options:**
+- A. For dangers at roadworks or the scene of an accident
+- B. For an exceptionally wide vehicle
+- C. For a large transport proceeding at low speed
+
+**Correct:**
+- A. For dangers at roadworks or the scene of an accident
+- B. For an exceptionally wide vehicle
+- C. For a large transport proceeding at low speed
+
+---
+
+## Set 2: Hear, Siren, Questions (1)
+
+### 1.2.38-002
+
+**You hear a siren. Which questions must you ask yourself?**
+
+**Options:**
+- A. Where is the emergency vehicle coming from?
+- B. Could I obstruct the emergency vehicle?
+- C. Is this vehicle allowed to use a siren at all?
+
+**Correct:**
+- A. Where is the emergency vehicle coming from?
+- B. Could I obstruct the emergency vehicle?
+
+---
+
 ## End of lesson 50
 
 | | |
 |---|---|
 | Done | Tick **50** on [00_ROADMAP.md](./00_ROADMAP.md) |
-| Index | [All topics on main page](../README.md#all-topics-click-any) |
-| Home | [START_HERE.md](../START_HERE.md) |
+| Index | [All topics](../README.md#all-topics-click-any) |

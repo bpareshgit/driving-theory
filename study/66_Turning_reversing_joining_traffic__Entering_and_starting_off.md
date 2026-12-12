@@ -2,51 +2,53 @@
 
 | | |
 |---|---|
-| **Path** | [Start](../START_HERE.md) → [All topics](../README.md#all-topics-click-any) → [Roadmap](./00_ROADMAP.md) → **66 (this file)** |
-| **Topic** | Turning, reversing & joining traffic |
-| **Questions** | 9 · pictures embedded where available · no Points / licences |
+| **Path** | [Start](../START_HERE.md) → [All topics](../README.md#all-topics-click-any) → [Roadmap](./00_ROADMAP.md) → **66** |
+| **Questions** | 9 · **similar questions grouped** · pictures where available |
 | **Section** | Later / optional |
 
----
-
-## How to use
-
-1. Cover **Correct**, answer with the picture if shown.
-2. At the end, tick this item on the [roadmap](./00_ROADMAP.md).
-3. Lost? → [START_HERE.md](../START_HERE.md)
+> Look-alike questions sit next to each other (same rule, different wording or picture) so you can compare answers quickly.
 
 ---
 
-## 1.2.10-005
+## Sets in this lesson
 
-**You want to turn out of a road with a sunken kerbstone into another road. A car is coming from the left. What applies here?**
+1. **Left Turn, Wait, Pedestrian** — 7 Q
+2. **Parking** — 1 Q
+3. **When, Leaving, Edge** — 1 Q
+
+---
+
+## Set 1: Left Turn, Wait, Pedestrian (7)
+
+### 1.2.10-106
+
+**You want to leave a property lot and turn right into a road. Cyclists are approaching from the left. Who is required to wait?**
 
 **Options:**
-- A. Whoever turns into a road over a sunken kerbstone must wait
-- B. The rule "right before left"
-- C. The sunken kerbstone is of no relevance for the obligation to wait
+- A. I have to wait
+- B. The cyclists have to wait
+- C. Everyone is required to stop and then agree among one another who should proceed first
 
 **Correct:**
-- A. Whoever turns into a road over a sunken kerbstone must wait
+- A. I have to wait
 
 ---
 
-## 1.2.10-101
+### 1.2.10-105
 
-**What must you do when leaving the edge of the roadway?**
+**You want to leave a traffic-calming zone and begin driving along a road. Cyclists are approaching from the left. Who is required to wait?**
 
 **Options:**
-- A. Check for traffic from behind
-- B. Switch on your direction indicator
-- C. A look into the rear-view mirror is sufficient
+- A. I have to wait
+- B. The cyclists have to wait
+- C. Everyone is required to stop and then agree among one another who should proceed first
 
 **Correct:**
-- A. Check for traffic from behind
-- B. Switch on your direction indicator
+- A. I have to wait
 
 ---
 
-## 1.2.10-104
+### 1.2.10-104
 
 **You want to leave a traffic-calming zone and begin driving along a road. What should you do?**
 
@@ -61,66 +63,7 @@
 
 ---
 
-## 1.2.10-105
-
-**You want to leave a traffic-calming zone and begin driving along a road. Cyclists are approaching from the left. Who is required to wait?**
-
-**Options:**
-- A. I have to wait
-- B. The cyclists have to wait
-- C. Everyone is required to stop and then agree among one another who should proceed first
-
-**Correct:**
-- A. I have to wait
-
----
-
-## 1.2.10-106
-
-**You want to leave a property lot and turn right into a road. Cyclists are approaching from the left. Who is required to wait?**
-
-**Options:**
-- A. I have to wait
-- B. The cyclists have to wait
-- C. Everyone is required to stop and then agree among one another who should proceed first
-
-**Correct:**
-- A. I have to wait
-
----
-
-## 1.2.10-107
-
-**You want to leave a property lot and turn into a road while passing over a footpath. What must you look out for?**
-
-**Options:**
-- A. Pedestrians on the footpath may not be endangered
-- B. You should be directed by another person if necessary
-- C. First take note of the flowing traffic on the road
-
-**Correct:**
-- A. Pedestrians on the footpath may not be endangered
-- B. You should be directed by another person if necessary
-
----
-
-## 1.2.10-109
-
-**You want to exit a parking space and move into the moving traffic. What should you do?**
-
-**Options:**
-- A. I may not endanger the moving traffic
-- B. I have to indicate before moving off
-- C. I have to take note of the traffic behind me
-
-**Correct:**
-- A. I may not endanger the moving traffic
-- B. I have to indicate before moving off
-- C. I have to take note of the traffic behind me
-
----
-
-## 1.2.10-006-M
+### 1.2.10-006-M
 
 **You want to leave the [petrol station]. What is correct?**
 
@@ -136,7 +79,22 @@
 
 ---
 
-## 1.2.10-108
+### 1.2.10-107
+
+**You want to leave a property lot and turn into a road while passing over a footpath. What must you look out for?**
+
+**Options:**
+- A. Pedestrians on the footpath may not be endangered
+- B. You should be directed by another person if necessary
+- C. First take note of the flowing traffic on the road
+
+**Correct:**
+- A. Pedestrians on the footpath may not be endangered
+- B. You should be directed by another person if necessary
+
+---
+
+### 1.2.10-108
 
 **You want to exit the property lot. What is the right thing to do?**
 
@@ -153,10 +111,58 @@
 
 ---
 
+### 1.2.10-005
+
+**You want to turn out of a road with a sunken kerbstone into another road. A car is coming from the left. What applies here?**
+
+**Options:**
+- A. Whoever turns into a road over a sunken kerbstone must wait
+- B. The rule "right before left"
+- C. The sunken kerbstone is of no relevance for the obligation to wait
+
+**Correct:**
+- A. Whoever turns into a road over a sunken kerbstone must wait
+
+---
+
+## Set 2: Parking (1)
+
+### 1.2.10-109
+
+**You want to exit a parking space and move into the moving traffic. What should you do?**
+
+**Options:**
+- A. I may not endanger the moving traffic
+- B. I have to indicate before moving off
+- C. I have to take note of the traffic behind me
+
+**Correct:**
+- A. I may not endanger the moving traffic
+- B. I have to indicate before moving off
+- C. I have to take note of the traffic behind me
+
+---
+
+## Set 3: When, Leaving, Edge (1)
+
+### 1.2.10-101
+
+**What must you do when leaving the edge of the roadway?**
+
+**Options:**
+- A. Check for traffic from behind
+- B. Switch on your direction indicator
+- C. A look into the rear-view mirror is sufficient
+
+**Correct:**
+- A. Check for traffic from behind
+- B. Switch on your direction indicator
+
+---
+
 ## End of lesson 66
 
 | | |
 |---|---|
 | Done | Tick **66** on [00_ROADMAP.md](./00_ROADMAP.md) |
-| Index | [All topics on main page](../README.md#all-topics-click-any) |
-| Home | [START_HERE.md](../START_HERE.md) |
+| Index | [All topics](../README.md#all-topics-click-any) |

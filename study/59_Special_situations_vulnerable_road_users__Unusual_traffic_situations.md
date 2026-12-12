@@ -2,37 +2,26 @@
 
 | | |
 |---|---|
-| **Path** | [Start](../START_HERE.md) → [All topics](../README.md#all-topics-click-any) → [Roadmap](./00_ROADMAP.md) → **59 (this file)** |
-| **Topic** | Special situations & vulnerable road users |
-| **Questions** | 13 · pictures embedded where available · no Points / licences |
+| **Path** | [Start](../START_HERE.md) → [All topics](../README.md#all-topics-click-any) → [Roadmap](./00_ROADMAP.md) → **59** |
+| **Questions** | 13 · **similar questions grouped** · pictures where available |
 | **Section** | Later / optional |
 
----
-
-## How to use
-
-1. Cover **Correct**, answer with the picture if shown.
-2. At the end, tick this item on the [roadmap](./00_ROADMAP.md).
-3. Lost? → [START_HERE.md](../START_HERE.md)
+> Look-alike questions sit next to each other (same rule, different wording or picture) so you can compare answers quickly.
 
 ---
 
-## 1.2.11-003
+## Sets in this lesson
 
-**Which are the areas you must not drive into when there is traffic congestion?**
-
-**Options:**
-- A. Crossroads
-- B. Level crossings
-- C. Driveways
-
-**Correct:**
-- A. Crossroads
-- B. Level crossings
+1. **Near-identical wording · Pedestrian, Bus** — 3 Q
+2. **Truck** — 1 Q
+3. **Wait, Stopping** — 6 Q
+4. **Left Turn** — 3 Q
 
 ---
 
-## 1.2.11-004
+## Set 1: Near-identical wording · Pedestrian, Bus (3)
+
+### 1.2.11-004
 
 **Which are the areas you must not drive into when there is traffic congestion?**
 
@@ -47,7 +36,22 @@
 
 ---
 
-## 1.2.11-006
+### 1.2.11-003
+
+**Which are the areas you must not drive into when there is traffic congestion?**
+
+**Options:**
+- A. Crossroads
+- B. Level crossings
+- C. Driveways
+
+**Correct:**
+- A. Crossroads
+- B. Level crossings
+
+---
+
+### 1.2.11-006
 
 **During traffic congestion, what parts of the road infrastructure must be kept clear?**
 
@@ -62,121 +66,9 @@
 
 ---
 
-## 1.2.11-005-B
+## Set 2: Truck (1)
 
-**What do you do?**
-
-![Question 1.2.11-005-B](../images/1_2_11-005-B.png)
-
-**Options:**
-- A. Reduce speed and, if necessary, stop
-- B. Proceed, pulling over onto the pavement
-- C. Speed up and proceed since the oncoming traffic must wait
-
-**Correct:**
-- A. Reduce speed and, if necessary, stop
-
----
-
-## 1.2.11-007-M
-
-**You want to continue driving straight ahead. What is correct in this situation?**
-
-![Question 1.2.11-007-M](../images/1_2_11-007-M.png)
-
-**Options:**
-- A. I allow the convoy to pass through
-- B. I wait at the stop line
-- C. I cross over the junction
-
-**Correct:**
-- A. I allow the convoy to pass through
-- B. I wait at the stop line
-
----
-
-## 1.2.11-103-M
-
-**You want to continue driving straight ahead. What is the right course of action?**
-
-![Question 1.2.11-103-M](../images/1_2_11-103-M.png)
-
-**Options:**
-- A. I remain waiting in my lane
-- B. I move to the right if there is sufficient space in the traffic
-- C. I overtake the vehicle alongside me and switch lanes
-
-**Correct:**
-- A. I remain waiting in my lane
-- B. I move to the right if there is sufficient space in the traffic
-
----
-
-## 1.2.11-104
-
-**What should you do?**
-
-![Question 1.2.11-104](../images/1_2_11-104.png)
-
-**Options:**
-- A. Stop before the left turn and keep the central divide clear
-- B. Turn smoothly, so as not to impede following traffic
-- C. Come to a stop in the central divide, where the other car is stopped
-
-**Correct:**
-- A. Stop before the left turn and keep the central divide clear
-
----
-
-## 1.2.11-105
-
-**What is the right course of action?**
-
-![Question 1.2.11-105](../images/1_2_11-105.png)
-
-**Options:**
-- A. Slow down
-- B. Accelerate
-- C. Swerve to the left
-
-**Correct:**
-- A. Slow down
-
----
-
-## 1.2.11-107
-
-**What is the right course of action?**
-
-![Question 1.2.11-107](../images/1_2_11-107.png)
-
-**Options:**
-- A. Slow down
-- B. Accelerate
-- C. Swerve to the left
-
-**Correct:**
-- A. Slow down
-
----
-
-## 1.2.11-112
-
-**You want to drive straight ahead. What should you do?**
-
-![Question 1.2.11-112](../images/1_2_11-112.png)
-
-**Options:**
-- A. - at the stop line
-- B. - between the yellow and the blue vehicle
-- C. - directly behind the yellow vehicle
-
-**Correct:**
-- A. - at the stop line
-
----
-
-## 1.2.11-113-M
+### 1.2.11-113-M
 
 **When may you begin driving?**
 
@@ -193,7 +85,59 @@
 
 ---
 
-## 1.2.11-201-M
+## Set 3: Wait, Stopping (6)
+
+### 1.2.11-112
+
+**You want to drive straight ahead. What should you do?**
+
+![Question 1.2.11-112](../images/1_2_11-112.png)
+
+**Options:**
+- A. - at the stop line
+- B. - between the yellow and the blue vehicle
+- C. - directly behind the yellow vehicle
+
+**Correct:**
+- A. - at the stop line
+
+---
+
+### 1.2.11-007-M
+
+**You want to continue driving straight ahead. What is correct in this situation?**
+
+![Question 1.2.11-007-M](../images/1_2_11-007-M.png)
+
+**Options:**
+- A. I allow the convoy to pass through
+- B. I wait at the stop line
+- C. I cross over the junction
+
+**Correct:**
+- A. I allow the convoy to pass through
+- B. I wait at the stop line
+
+---
+
+### 1.2.11-103-M
+
+**You want to continue driving straight ahead. What is the right course of action?**
+
+![Question 1.2.11-103-M](../images/1_2_11-103-M.png)
+
+**Options:**
+- A. I remain waiting in my lane
+- B. I move to the right if there is sufficient space in the traffic
+- C. I overtake the vehicle alongside me and switch lanes
+
+**Correct:**
+- A. I remain waiting in my lane
+- B. I move to the right if there is sufficient space in the traffic
+
+---
+
+### 1.2.11-201-M
 
 **You want to drive straight ahead. What should you do if the [red] truck immediately drives off on “green”?**
 
@@ -210,7 +154,7 @@
 
 ---
 
-## 1.2.11-202-M
+### 1.2.11-202-M
 
 **You want to drive straight ahead. Where should you position yourself in this situation?**
 
@@ -226,10 +170,75 @@
 
 ---
 
+### 1.2.11-005-B
+
+**What do you do?**
+
+![Question 1.2.11-005-B](../images/1_2_11-005-B.png)
+
+**Options:**
+- A. Reduce speed and, if necessary, stop
+- B. Proceed, pulling over onto the pavement
+- C. Speed up and proceed since the oncoming traffic must wait
+
+**Correct:**
+- A. Reduce speed and, if necessary, stop
+
+---
+
+## Set 4: Left Turn (3)
+
+### 1.2.11-105
+
+**What is the right course of action?**
+
+![Question 1.2.11-105](../images/1_2_11-105.png)
+
+**Options:**
+- A. Slow down
+- B. Accelerate
+- C. Swerve to the left
+
+**Correct:**
+- A. Slow down
+
+---
+
+### 1.2.11-107
+
+**What is the right course of action?**
+
+![Question 1.2.11-107](../images/1_2_11-107.png)
+
+**Options:**
+- A. Slow down
+- B. Accelerate
+- C. Swerve to the left
+
+**Correct:**
+- A. Slow down
+
+---
+
+### 1.2.11-104
+
+**What should you do?**
+
+![Question 1.2.11-104](../images/1_2_11-104.png)
+
+**Options:**
+- A. Stop before the left turn and keep the central divide clear
+- B. Turn smoothly, so as not to impede following traffic
+- C. Come to a stop in the central divide, where the other car is stopped
+
+**Correct:**
+- A. Stop before the left turn and keep the central divide clear
+
+---
+
 ## End of lesson 59
 
 | | |
 |---|---|
 | Done | Tick **59** on [00_ROADMAP.md](./00_ROADMAP.md) |
-| Index | [All topics on main page](../README.md#all-topics-click-any) |
-| Home | [START_HERE.md](../START_HERE.md) |
+| Index | [All topics](../README.md#all-topics-click-any) |

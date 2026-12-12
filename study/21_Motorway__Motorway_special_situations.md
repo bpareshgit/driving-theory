@@ -2,22 +2,24 @@
 
 | | |
 |---|---|
-| **Path** | [Start](../START_HERE.md) → [All topics](../README.md#all-topics-click-any) → [Roadmap](./00_ROADMAP.md) → **21 (this file)** |
-| **Topic** | Motorway |
-| **Questions** | 2 · pictures embedded where available · no Points / licences |
+| **Path** | [Start](../START_HERE.md) → [All topics](../README.md#all-topics-click-any) → [Roadmap](./00_ROADMAP.md) → **21** |
+| **Questions** | 2 · **similar questions grouped** · pictures where available |
 | **Section** | Fast path (class B) |
 
----
-
-## How to use
-
-1. Cover **Correct**, answer with the picture if shown.
-2. At the end, tick this item on the [roadmap](./00_ROADMAP.md).
-3. Lost? → [START_HERE.md](../START_HERE.md)
+> Look-alike questions sit next to each other (same rule, different wording or picture) so you can compare answers quickly.
 
 ---
 
-## 2.1.07-106
+## Sets in this lesson
+
+1. **Speed, Braking, Stopping** — 1 Q
+2. **Braking, Parking, Motorway** — 1 Q
+
+---
+
+## Set 1: Speed, Braking, Stopping (1)
+
+### 2.1.07-106
 
 **One of your tyres bursts while you are travelling at high speed on an autobahn. What do you do?**
 
@@ -32,7 +34,9 @@
 
 ---
 
-## 2.1.07-002-B
+## Set 2: Braking, Parking, Motorway (1)
+
+### 2.1.07-002-B
 
 **What must you reckon with on this autobahn car park?**
 
@@ -54,5 +58,4 @@
 | | |
 |---|---|
 | Done | Tick **21** on [00_ROADMAP.md](./00_ROADMAP.md) |
-| Index | [All topics on main page](../README.md#all-topics-click-any) |
-| Home | [START_HERE.md](../START_HERE.md) |
+| Index | [All topics](../README.md#all-topics-click-any) |

@@ -2,22 +2,24 @@
 
 | | |
 |---|---|
-| **Path** | [Start](../START_HERE.md) → [All topics](../README.md#all-topics-click-any) → [Roadmap](./00_ROADMAP.md) → **34 (this file)** |
-| **Topic** | Defensive & anticipatory driving |
-| **Questions** | 2 · pictures embedded where available · no Points / licences |
+| **Path** | [Start](../START_HERE.md) → [All topics](../README.md#all-topics-click-any) → [Roadmap](./00_ROADMAP.md) → **34** |
+| **Questions** | 2 · **similar questions grouped** · pictures where available |
 | **Section** | Later / optional |
 
----
-
-## How to use
-
-1. Cover **Correct**, answer with the picture if shown.
-2. At the end, tick this item on the [roadmap](./00_ROADMAP.md).
-3. Lost? → [START_HERE.md](../START_HERE.md)
+> Look-alike questions sit next to each other (same rule, different wording or picture) so you can compare answers quickly.
 
 ---
 
-## 1.2.01-001
+## Sets in this lesson
+
+1. **Priority** — 1 Q
+2. **Children** — 1 Q
+
+---
+
+## Set 1: Priority (1)
+
+### 1.2.01-001
 
 **Participation in road traffic requires caution at all times and consideration towards other road users. What does this mean for you?**
 
@@ -32,7 +34,9 @@
 
 ---
 
-## 1.2.01-003
+## Set 2: Children (1)
+
+### 1.2.01-003
 
 **To which road users must you show particular care?**
 
@@ -52,5 +56,4 @@
 | | |
 |---|---|
 | Done | Tick **34** on [00_ROADMAP.md](./00_ROADMAP.md) |
-| Index | [All topics on main page](../README.md#all-topics-click-any) |
-| Home | [START_HERE.md](../START_HERE.md) |
+| Index | [All topics](../README.md#all-topics-click-any) |

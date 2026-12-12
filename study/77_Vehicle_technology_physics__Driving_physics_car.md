@@ -2,22 +2,24 @@
 
 | | |
 |---|---|
-| **Path** | [Start](../START_HERE.md) → [All topics](../README.md#all-topics-click-any) → [Roadmap](./00_ROADMAP.md) → **77 (this file)** |
-| **Topic** | Vehicle technology & physics |
-| **Questions** | 2 · pictures embedded where available · no Points / licences |
+| **Path** | [Start](../START_HERE.md) → [All topics](../README.md#all-topics-click-any) → [Roadmap](./00_ROADMAP.md) → **77** |
+| **Questions** | 2 · **similar questions grouped** · pictures where available |
 | **Section** | Later / optional |
 
----
-
-## How to use
-
-1. Cover **Correct**, answer with the picture if shown.
-2. At the end, tick this item on the [roadmap](./00_ROADMAP.md).
-3. Lost? → [START_HERE.md](../START_HERE.md)
+> Look-alike questions sit next to each other (same rule, different wording or picture) so you can compare answers quickly.
 
 ---
 
-## 1.7.01-003
+## Sets in this lesson
+
+1. **Speed** — 1 Q
+2. **Braking, Weather** — 1 Q
+
+---
+
+## Set 1: Speed (1)
+
+### 1.7.01-003
 
 **What influences the degree of centrifugal force on bends?**
 
@@ -32,7 +34,9 @@
 
 ---
 
-## 1.7.01-006
+## Set 2: Braking, Weather (1)
+
+### 1.7.01-006
 
 **Wet conditions can impair the effectiveness of drum brakes. What should you do?**
 
@@ -51,5 +55,4 @@
 | | |
 |---|---|
 | Done | Tick **77** on [00_ROADMAP.md](./00_ROADMAP.md) |
-| Index | [All topics on main page](../README.md#all-topics-click-any) |
-| Home | [START_HERE.md](../START_HERE.md) |
+| Index | [All topics](../README.md#all-topics-click-any) |

@@ -2,22 +2,24 @@
 
 | | |
 |---|---|
-| **Path** | [Start](../START_HERE.md) → [All topics](../README.md#all-topics-click-any) → [Roadmap](./00_ROADMAP.md) → **35 (this file)** |
-| **Topic** | Defensive & anticipatory driving |
-| **Questions** | 2 · pictures embedded where available · no Points / licences |
+| **Path** | [Start](../START_HERE.md) → [All topics](../README.md#all-topics-click-any) → [Roadmap](./00_ROADMAP.md) → **35** |
+| **Questions** | 2 · **similar questions grouped** · pictures where available |
 | **Section** | Later / optional |
 
----
-
-## How to use
-
-1. Cover **Correct**, answer with the picture if shown.
-2. At the end, tick this item on the [roadmap](./00_ROADMAP.md).
-3. Lost? → [START_HERE.md](../START_HERE.md)
+> Look-alike questions sit next to each other (same rule, different wording or picture) so you can compare answers quickly.
 
 ---
 
-## 1.1.10-001
+## Sets in this lesson
+
+1. **Distance, Alcohol** — 1 Q
+2. **Refrain, Driving, Any** — 1 Q
+
+---
+
+## Set 1: Distance, Alcohol (1)
+
+### 1.1.10-001
 
 **When ambient temperatures are high, this negatively affects driver concentration during long journeys and accident numbers rise. Which of the following is it advisable to do, so that you remain alert and can drive safely, even during high summer?**
 
@@ -32,7 +34,9 @@
 
 ---
 
-## 1.1.10-002
+## Set 2: Refrain, Driving, Any (1)
+
+### 1.1.10-002
 
 **You should refrain from driving any vehicle if you are experiencing what physical symptoms?**
 
@@ -53,5 +57,4 @@
 | | |
 |---|---|
 | Done | Tick **35** on [00_ROADMAP.md](./00_ROADMAP.md) |
-| Index | [All topics on main page](../README.md#all-topics-click-any) |
-| Home | [START_HERE.md](../START_HERE.md) |
+| Index | [All topics](../README.md#all-topics-click-any) |

@@ -2,22 +2,23 @@
 
 | | |
 |---|---|
-| **Path** | [Start](../START_HERE.md) → [All topics](../README.md#all-topics-click-any) → [Roadmap](./00_ROADMAP.md) → **13 (this file)** |
-| **Topic** | Pedestrians & cyclists |
-| **Questions** | 1 · pictures embedded where available · no Points / licences |
+| **Path** | [Start](../START_HERE.md) → [All topics](../README.md#all-topics-click-any) → [Roadmap](./00_ROADMAP.md) → **13** |
+| **Questions** | 1 · **similar questions grouped** · pictures where available |
 | **Section** | Fast path (class B) |
 
----
-
-## How to use
-
-1. Cover **Correct**, answer with the picture if shown.
-2. At the end, tick this item on the [roadmap](./00_ROADMAP.md).
-3. Lost? → [START_HERE.md](../START_HERE.md)
+> Look-alike questions sit next to each other (same rule, different wording or picture) so you can compare answers quickly.
 
 ---
 
-## 2.1.07-207
+## Sets in this lesson
+
+1. **All** — 1 Q
+
+---
+
+## Set 1: All (1)
+
+### 2.1.07-207
 
 **You stop to allow passengers to exit your vehicle on the right-side. A cycle path runs along there. What should you do?**
 
@@ -37,5 +38,4 @@
 | | |
 |---|---|
 | Done | Tick **13** on [00_ROADMAP.md](./00_ROADMAP.md) |
-| Index | [All topics on main page](../README.md#all-topics-click-any) |
-| Home | [START_HERE.md](../START_HERE.md) |
+| Index | [All topics](../README.md#all-topics-click-any) |

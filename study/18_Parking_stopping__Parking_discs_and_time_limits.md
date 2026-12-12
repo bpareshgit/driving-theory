@@ -2,22 +2,23 @@
 
 | | |
 |---|---|
-| **Path** | [Start](../START_HERE.md) → [All topics](../README.md#all-topics-click-any) → [Roadmap](./00_ROADMAP.md) → **18 (this file)** |
-| **Topic** | Parking & stopping |
-| **Questions** | 5 · pictures embedded where available · no Points / licences |
+| **Path** | [Start](../START_HERE.md) → [All topics](../README.md#all-topics-click-any) → [Roadmap](./00_ROADMAP.md) → **18** |
+| **Questions** | 5 · **similar questions grouped** · pictures where available |
 | **Section** | Fast path (class B) |
 
----
-
-## How to use
-
-1. Cover **Correct**, answer with the picture if shown.
-2. At the end, tick this item on the [roadmap](./00_ROADMAP.md).
-3. Lost? → [START_HERE.md](../START_HERE.md)
+> Look-alike questions sit next to each other (same rule, different wording or picture) so you can compare answers quickly.
 
 ---
 
-## 2.2.13-001
+## Sets in this lesson
+
+1. **Parking** — 5 Q
+
+---
+
+## Set 1: Parking (5)
+
+### 2.2.13-001
 
 **Where must you use a parking disc for parking?**
 
@@ -32,21 +33,7 @@
 
 ---
 
-## 2.2.13-002
-
-**The time on a parking meter has not yet run out. What do you do?**
-
-**Options:**
-- A. - use the time left on the meter without inserting more money
-- B. - not use the time left on the meter
-- C. - only use the time left on the meter when using a parking disc
-
-**Correct:**
-- A. - use the time left on the meter without inserting more money
-
----
-
-## 2.2.13-003
+### 2.2.13-003
 
 **At 10.40, you enter an area where parking is allowed for 2 hours when using a parking disc. What time must you set on the parking disc?**
 
@@ -60,7 +47,7 @@
 
 ---
 
-## 2.2.13-004
+### 2.2.13-004
 
 **You want to park in a car park where there is a parking-ticket machine. What must you remember?**
 
@@ -75,7 +62,7 @@
 
 ---
 
-## 2.2.13-101
+### 2.2.13-101
 
 **When may you remain parked at a parking meter without activating it?**
 
@@ -90,10 +77,23 @@
 
 ---
 
+### 2.2.13-002
+
+**The time on a parking meter has not yet run out. What do you do?**
+
+**Options:**
+- A. - use the time left on the meter without inserting more money
+- B. - not use the time left on the meter
+- C. - only use the time left on the meter when using a parking disc
+
+**Correct:**
+- A. - use the time left on the meter without inserting more money
+
+---
+
 ## End of lesson 18
 
 | | |
 |---|---|
 | Done | Tick **18** on [00_ROADMAP.md](./00_ROADMAP.md) |
-| Index | [All topics on main page](../README.md#all-topics-click-any) |
-| Home | [START_HERE.md](../START_HERE.md) |
+| Index | [All topics](../README.md#all-topics-click-any) |

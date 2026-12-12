@@ -2,37 +2,24 @@
 
 | | |
 |---|---|
-| **Path** | [Start](../START_HERE.md) → [All topics](../README.md#all-topics-click-any) → [Roadmap](./00_ROADMAP.md) → **12 (this file)** |
-| **Topic** | Pedestrians & cyclists |
-| **Questions** | 3 · pictures embedded where available · no Points / licences |
+| **Path** | [Start](../START_HERE.md) → [All topics](../README.md#all-topics-click-any) → [Roadmap](./00_ROADMAP.md) → **12** |
+| **Questions** | 3 · **similar questions grouped** · pictures where available |
 | **Section** | Fast path (class B) |
 
----
-
-## How to use
-
-1. Cover **Correct**, answer with the picture if shown.
-2. At the end, tick this item on the [roadmap](./00_ROADMAP.md).
-3. Lost? → [START_HERE.md](../START_HERE.md)
+> Look-alike questions sit next to each other (same rule, different wording or picture) so you can compare answers quickly.
 
 ---
 
-## 1.1.07-009
+## Sets in this lesson
 
-**You are approaching a school. Children are leaving the school grounds. What must you reckon with?**
-
-**Options:**
-- A. - rush onto the road without thinking
-- B. - ride their bicycles onto the road without paying attention
-- C. - always conduct themselves properly on the road
-
-**Correct:**
-- A. - rush onto the road without thinking
-- B. - ride their bicycles onto the road without paying attention
+1. **Children** — 2 Q
+2. **Children** — 1 Q
 
 ---
 
-## 2.2.14-105
+## Set 1: Children (2)
+
+### 2.2.14-105
 
 **What is important when children are getting in and out of a car?**
 
@@ -47,7 +34,7 @@
 
 ---
 
-## 2.2.14-110
+### 2.2.14-110
 
 **You want to let a child out of your car. What should you be aware of when doing so?**
 
@@ -63,10 +50,26 @@
 
 ---
 
+## Set 2: Children (1)
+
+### 1.1.07-009
+
+**You are approaching a school. Children are leaving the school grounds. What must you reckon with?**
+
+**Options:**
+- A. - rush onto the road without thinking
+- B. - ride their bicycles onto the road without paying attention
+- C. - always conduct themselves properly on the road
+
+**Correct:**
+- A. - rush onto the road without thinking
+- B. - ride their bicycles onto the road without paying attention
+
+---
+
 ## End of lesson 12
 
 | | |
 |---|---|
 | Done | Tick **12** on [00_ROADMAP.md](./00_ROADMAP.md) |
-| Index | [All topics on main page](../README.md#all-topics-click-any) |
-| Home | [START_HERE.md](../START_HERE.md) |
+| Index | [All topics](../README.md#all-topics-click-any) |

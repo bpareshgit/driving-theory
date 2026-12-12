@@ -2,22 +2,24 @@
 
 | | |
 |---|---|
-| **Path** | [Start](../START_HERE.md) → [All topics](../README.md#all-topics-click-any) → [Roadmap](./00_ROADMAP.md) → **28 (this file)** |
-| **Topic** | Traffic signs & road markings |
-| **Questions** | 2 · pictures embedded where available · no Points / licences |
+| **Path** | [Start](../START_HERE.md) → [All topics](../README.md#all-topics-click-any) → [Roadmap](./00_ROADMAP.md) → **28** |
+| **Questions** | 2 · **similar questions grouped** · pictures where available |
 | **Section** | Fast path (class B) |
 
----
-
-## How to use
-
-1. Cover **Correct**, answer with the picture if shown.
-2. At the end, tick this item on the [roadmap](./00_ROADMAP.md).
-3. Lost? → [START_HERE.md](../START_HERE.md)
+> Look-alike questions sit next to each other (same rule, different wording or picture) so you can compare answers quickly.
 
 ---
 
-## 1.4.43-101
+## Sets in this lesson
+
+1. **Trailer** — 1 Q
+2. **Give Way, Parking, Motorway** — 1 Q
+
+---
+
+## Set 1: Trailer (1)
+
+### 1.4.43-101
 
 **What can red-white warning plates on vehicles indicate?**
 
@@ -32,7 +34,9 @@
 
 ---
 
-## 2.4.43-002
+## Set 2: Give Way, Parking, Motorway (1)
+
+### 2.4.43-002
 
 **You need assistance on the autobahn. Which information does the arrow on the roadside marker give you?**
 
@@ -53,5 +57,4 @@
 | | |
 |---|---|
 | Done | Tick **28** on [00_ROADMAP.md](./00_ROADMAP.md) |
-| Index | [All topics on main page](../README.md#all-topics-click-any) |
-| Home | [START_HERE.md](../START_HERE.md) |
+| Index | [All topics](../README.md#all-topics-click-any) |

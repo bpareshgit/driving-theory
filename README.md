@@ -22,6 +22,8 @@ Method: [HOW_TO_REVISE.md](./HOW_TO_REVISE.md)
 
 Every scenario is a separate lesson with questions + pictures.
 
+Inside each lesson, **similar / look-alike questions are grouped** so you can compare wording traps quickly.
+
 ### Fast path (class B)
 
 #### Right of way (56 questions)
