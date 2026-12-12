@@ -1,5 +1,7 @@
 # How to revise quickly (car / class B)
 
+**First open → [START_HERE.md](./START_HERE.md)** then the [roadmap](./study/00_ROADMAP.md).
+
 ## Where to start
 
 Do **not** start at question 1 of the full bank. Start with situations that cost the most exam points and confuse people most.
@@ -27,12 +29,10 @@ Skip for now (if you only need car / class B): heavy **truck** blocks (rest peri
 
 ## What to open
 
-1. **Study files with pictures** → folder [`study/`](./study/)  
-   - Start here: [Right of way — junctions](./study/Right_of_way__Priority_rules_at_junctions.md)  
-   - More scenario files will appear here as you study each topic.
-2. **Topic map** → [STUDY_TOPICS.md](./STUDY_TOPICS.md) (what exists, how many questions)
-3. **Full bank** (only for lookup) → [driving_theory_questions.md](./driving_theory_questions.md)  
-   Pictures live in [`images/`](./images/).
+1. [START_HERE.md](./START_HERE.md)  
+2. [study/00_ROADMAP.md](./study/00_ROADMAP.md) — tick as you go  
+3. Next numbered lesson (e.g. [1.1 junctions](./study/01_Right_of_way__Priority_rules_at_junctions.md))  
+4. Full bank only for lookup: [driving_theory_questions.md](./driving_theory_questions.md)
 
 On GitHub: open the `.md` file — images show inline.  
 In Cursor/VS Code: open the file → **Markdown preview**.
@@ -96,8 +96,8 @@ Use that sheet for the last days before the exam — not the full bank.
 
 ## Today’s first step
 
-1. Open [study/Right_of_way__Priority_rules_at_junctions.md](./study/Right_of_way__Priority_rules_at_junctions.md)  
-2. Learn the 5 rule bullets at the top  
-3. Do 10–15 picture questions  
-4. Write down 2 traps that almost fooled you  
-5. Continue with the next Right of way scenario, then Speed & braking distance
+1. Open [START_HERE.md](./START_HERE.md)  
+2. Open lesson [1.1](./study/01_Right_of_way__Priority_rules_at_junctions.md)  
+3. Learn the rule bullets → do 10–15 picture questions  
+4. Write 2 traps → tick **1.1** on the [roadmap](./study/00_ROADMAP.md)  
+5. Say **`next`** in chat (or open the next roadmap link)

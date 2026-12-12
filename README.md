@@ -1,53 +1,38 @@
-# Driving Theory — Study Pack (with pictures)
+# Driving Theory — Study Pack
 
-German driving theory questions grouped by real driving situations.
+German driving theory, grouped by real situations, **with pictures**.
 
-**Start here → [HOW_TO_REVISE.md](./HOW_TO_REVISE.md)** (where to begin + how to revise quickly)
+## Follow this path (do not get lost)
 
-Source bank: [yowmamasita/driving-theory](https://github.com/yowmamasita/driving-theory)
+```
+START_HERE  →  Roadmap  →  One lesson  →  Tick box  →  Next lesson
+```
 
----
+| Step | Open this |
+|------|-----------|
+| 1 | **[START_HERE.md](./START_HERE.md)** |
+| 2 | **[study/00_ROADMAP.md](./study/00_ROADMAP.md)** |
+| 3 | **[Lesson 1.1 — Right of way](./study/01_Right_of_way__Priority_rules_at_junctions.md)** |
 
-## Fast path (car / class B)
-
-Do these topics in order — highest exam value first:
-
-1. Right of way  
-2. Speed & braking distance  
-3. Overtaking & passing  
-4. Pedestrians & cyclists  
-5. Alcohol, drugs & medication  
-6. Parking & stopping  
-7. Motorway  
-8. Railway crossings  
-9. Traffic lights / police signals  
-10. Traffic signs (regulatory first)
-
-Full map: [STUDY_TOPICS.md](./STUDY_TOPICS.md) (2413 questions)
+Quick method: [HOW_TO_REVISE.md](./HOW_TO_REVISE.md)
 
 ---
 
-## Study files (with pictures)
+## What this repo is for
 
-Open [`study/`](./study/). Pictures render on GitHub and in Markdown preview.
-
-| File | Contents |
-|------|----------|
-| [Right of way — junctions](./study/Right_of_way__Priority_rules_at_junctions.md) | 54 questions + pictures — **start here** |
-| [study/README.md](./study/README.md) | How study files work |
+- Learn **one scenario at a time** (rule → questions + pictures → traps)  
+- Car / class B **fast path** first  
+- Tick progress on the roadmap so you always know what is next  
 
 ---
 
-## How to view
+## Extra files (optional — ignore at first)
 
-- **GitHub:** open a study `.md` — pictures show inline  
-- **Cursor / VS Code:** open file → Markdown preview  
+| File | Purpose |
+|------|---------|
+| [STUDY_TOPICS.md](./STUDY_TOPICS.md) | Full topic/scenario counts (2413) |
+| [driving_theory_questions.md](./driving_theory_questions.md) | Full bank lookup |
+| [images/](./images/) | 769 pictures |
+| `ALL_QUESTIONS_REVISION.*` / `revision-by-theme/` | Extra drills only |
 
-Study files omit Points and licence classes on purpose.
-
----
-
-## Full question bank
-
-- [`driving_theory_questions.md`](./driving_theory_questions.md) — original text + image links  
-- [`images/`](./images/) — 769 question pictures  
+Source: [yowmamasita/driving-theory](https://github.com/yowmamasita/driving-theory)

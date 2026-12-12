@@ -1,8 +1,18 @@
-# Right of way — Priority rules at junctions
+# 1.1 Right of way — Priority rules at junctions
 
-Pictures are embedded from `images/`. Open this file in any Markdown viewer (VS Code, GitHub, Obsidian).
+| | |
+|---|---|
+| **Path** | [Start](../START_HERE.md) → [Roadmap](./00_ROADMAP.md) → **1.1 (this file)** |
+| **Next** | Say **`next`** in chat for **1.2** (special situations), then tick 1.1 on the roadmap |
+| **Questions** | 54 · pictures embedded · no Points / licence lines |
 
-**54 questions** · Points and licence classes omitted on purpose.
+---
+
+## How to use this file
+
+1. Read **The rule** below once.  
+2. For each question: look at the picture → choose answers → then reveal **Correct**.  
+3. At the end: write 2 traps → open [roadmap](./00_ROADMAP.md) → tick **1.1**.
 
 ---
 
@@ -881,3 +891,11 @@ Pictures are embedded from `images/`. Open this file in any Markdown viewer (VS 
 - A. I have to wait
 
 ---
+
+## End of 1.1
+
+| Done? | Action |
+|-------|--------|
+| Yes | Tick **1.1** on [00_ROADMAP.md](./00_ROADMAP.md) |
+| Next | Say **`next`** in chat → lesson **1.2** (Priority in special situations) |
+| Lost | Go to [START_HERE.md](../START_HERE.md) |

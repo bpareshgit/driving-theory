@@ -1,7 +1,9 @@
-# Study files (with pictures)
+# Study folder
 
-- Question images live in `../images/` (769 files).
-- Each topic/scenario markdown embeds pictures with relative paths.
-- Open a `.md` file in VS Code / Cursor preview, or push to GitHub to view images online.
+**Do not browse randomly.** Use this order:
 
-When you say **make revision sheet**, these will also be exported to a short PDF/Word per topic (images included where possible).
+1. [../START_HERE.md](../START_HERE.md)  
+2. [00_ROADMAP.md](./00_ROADMAP.md) ← main menu + checkboxes  
+3. The next numbered lesson (`01_…`, `02_…`, …)
+
+Pictures are in `../images/` and show inside each lesson on GitHub / Markdown preview.
