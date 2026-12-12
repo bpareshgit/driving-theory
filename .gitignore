@@ -1,0 +1,7 @@
+# Working / parser temp files
+_*.json
+_*.txt
+_*.md
+.DS_Store
+*.pyc
+__pycache__/
