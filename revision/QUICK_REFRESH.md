@@ -4,6 +4,8 @@
 
 How to use: skim one topic (3–5 min). Read **DO** / **DON’T** first. Only open full question lessons if a trap still confuses you.
 
+**Numbers sheet (parking metres, load projections, gaps):** [NUMBERS_TO_MEMORISE.html](./NUMBERS_TO_MEMORISE.html) · [NUMBERS_TO_MEMORISE.md](./NUMBERS_TO_MEMORISE.md)
+
 Index of lessons with pictures: [All topics](../README.md#all-topics-click-any)
 
 ---

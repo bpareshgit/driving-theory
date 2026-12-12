@@ -20,9 +20,9 @@ Method: [HOW_TO_REVISE.md](./HOW_TO_REVISE.md)
 
 | File | Use |
 |------|-----|
-| **[revision/QUICK_REFRESH.html](./revision/QUICK_REFRESH.html)** | Nice DO / DON’T guide — open in browser, print or save PDF |
-| **[revision/QUICK_REFRESH.md](./revision/QUICK_REFRESH.md)** | Same text on GitHub |
-| **[revision/Driving_Theory_Quick_Refresh.pdf](./revision/Driving_Theory_Quick_Refresh.pdf)** | Printable PDF |
+| **[revision/QUICK_REFRESH.html](./revision/QUICK_REFRESH.html)** | DO / DON’T guide — browser / print |
+| **[revision/NUMBERS_TO_MEMORISE.html](./revision/NUMBERS_TO_MEMORISE.html)** | **Numbers only** — parking distances, load projections, gaps… |
+| **[revision/Driving_Theory_Quick_Refresh.pdf](./revision/Driving_Theory_Quick_Refresh.pdf)** | Quick Refresh PDF |
 
 ---
 

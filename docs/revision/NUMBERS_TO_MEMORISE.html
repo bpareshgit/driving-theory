@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Numbers to Memorise — Driving Theory</title>
+<style>
+  :root {
+    --ink: #15202b;
+    --muted: #5a6a78;
+    --line: #d7dee5;
+    --paper: #f7f9fb;
+    --card: #ffffff;
+    --do: #0b6e4f;
+    --do-bg: #e7f6ef;
+    --dont: #9b2226;
+    --dont-bg: #fceeed;
+    --accent: #1d4e89;
+    --num: #8a4b08;
+    --num-bg: #fff6e8;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: "Source Serif 4", Palatino, Georgia, serif;
+    color: var(--ink);
+    background:
+      radial-gradient(1000px 420px at 0% 0%, #e8f0fa 0%, transparent 55%),
+      radial-gradient(800px 360px at 100% 10%, #fff0df 0%, transparent 50%),
+      var(--paper);
+    line-height: 1.5;
+  }
+  .wrap { max-width: 860px; margin: 0 auto; padding: 2rem 1.2rem 4rem; }
+  header.hero {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 18px;
+    padding: 1.5rem;
+    margin-bottom: 1rem;
+  }
+  .eyebrow {
+    font-family: "DM Sans", sans-serif;
+    font-size: .72rem;
+    letter-spacing: .12em;
+    text-transform: uppercase;
+    color: var(--num);
+    font-weight: 700;
+    margin: 0 0 .4rem;
+  }
+  h1 { margin: 0 0 .6rem; font-size: clamp(1.7rem, 4vw, 2.3rem); letter-spacing: -0.02em; }
+  .lead { margin: 0; color: var(--muted); }
+  nav.toc {
+    display: flex; flex-wrap: wrap; gap: .45rem; margin-top: 1rem;
+    font-family: "DM Sans", sans-serif;
+  }
+  nav.toc a {
+    text-decoration: none; color: var(--ink); background: #eef3f9;
+    border: 1px solid var(--line); border-radius: 999px; padding: .3rem .65rem;
+    font-size: .8rem; font-weight: 600;
+  }
+  .print button {
+    margin-top: 1rem; background: var(--ink); color: #fff; border: 0;
+    border-radius: 999px; padding: .55rem 1rem; font-weight: 700; cursor: pointer;
+    font-family: "DM Sans", sans-serif;
+  }
+  section {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 16px;
+    padding: 1.15rem 1.2rem 1.3rem;
+    margin: 0 0 .9rem;
+  }
+  h2 { margin: 0 0 .75rem; font-size: 1.25rem; }
+  table { width: 100%; border-collapse: collapse; font-family: "DM Sans", sans-serif; font-size: .9rem; }
+  th, td { border: 1px solid var(--line); padding: .45rem .55rem; text-align: left; vertical-align: top; }
+  th { background: #eef3f9; }
+  td.n, th.n { text-align: right; white-space: nowrap; font-weight: 700; color: var(--num); background: var(--num-bg); }
+  .grid { display: grid; grid-template-columns: 1fr 1fr; gap: .7rem; margin-top: .8rem; }
+  @media (max-width: 700px) { .grid { grid-template-columns: 1fr; } }
+  .box { border-radius: 12px; padding: .8rem 1rem; font-family: "DM Sans", sans-serif; font-size: .9rem; }
+  .box h3 { margin: 0 0 .45rem; font-size: .72rem; letter-spacing: .08em; text-transform: uppercase; }
+  .do { background: var(--do-bg); border: 1px solid #b7e0cc; }
+  .do h3 { color: var(--do); }
+  .dont { background: var(--dont-bg); border: 1px solid #f0c2c4; }
+  .dont h3 { color: var(--dont); }
+  .box ul { margin: 0; padding-left: 1.1rem; }
+  .mem {
+    margin-top: .8rem; font-family: "DM Sans", sans-serif; font-size: .92rem;
+    background: #f3f1ea; border-radius: 10px; padding: .7rem .85rem; font-weight: 650;
+  }
+  .drill {
+    background: #15202b; color: #fff; border-radius: 16px; padding: 1.2rem 1.3rem;
+  }
+  .drill h2 { color: #fff; }
+  .drill ol { font-family: "DM Sans", sans-serif; }
+  .drill li { margin: .4rem 0; }
+  .links { margin: .7rem 0 0; font-family: "DM Sans", sans-serif; font-size: .85rem; color: var(--muted); }
+  .links a { color: var(--accent); }
+  footer { margin-top: 1rem; color: var(--muted); font-family: "DM Sans", sans-serif; font-size: .85rem; }
+  @media print {
+    body { background: #fff; }
+    .print, nav.toc { display: none; }
+    section, header.hero, .drill { break-inside: avoid; }
+  }
+</style>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@500;700&family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&display=swap" rel="stylesheet">
+</head>
+<body>
+<div class="wrap">
+  <header class="hero">
+    <p class="eyebrow">Dedicated numbers sheet · Class B</p>
+    <h1>Numbers to memorise</h1>
+    <p class="lead">Parking gaps, load projections, following distance, alcohol, breakdown distances — all the figures that trip people up.</p>
+    <div class="print"><button type="button" onclick="window.print()">Print / Save as PDF</button></div>
+    <nav class="toc">
+      <a href="#parking">Parking distances</a>
+      <a href="#loads">Loads / projections</a>
+      <a href="#distance">Following / braking</a>
+      <a href="#alcohol">Alcohol</a>
+      <a href="#breakdown">Breakdown / motorway</a>
+      <a href="#drill">2-minute drill</a>
+    </nav>
+  </header>
+
+  <section id="parking">
+    <h2>A. Parking &amp; stopping — keep this clear</h2>
+    <table>
+      <tr><th>Situation</th><th class="n">Distance</th><th>Note</th></tr>
+      <tr><td>Before a <strong>pedestrian crossing</strong> (and on it)</td><td class="n">5 m</td><td>No stopping / parking</td></tr>
+      <tr><td>Before &amp; after <strong>junction</strong> (no cycle path)</td><td class="n">5 m</td><td>Parking prohibited</td></tr>
+      <tr><td>Before &amp; after junction <strong>with cycle path</strong> on the right</td><td class="n">8 m</td><td>Parking prohibited</td></tr>
+      <tr><td>Before &amp; after <strong>bus / tram stop</strong> sign</td><td class="n">15 m</td><td>Parking prohibited</td></tr>
+      <tr><td>Before <strong>traffic lights</strong> if you would hide them</td><td class="n">10 m</td><td>Keep clear</td></tr>
+      <tr><td>Before <strong>Stop / Give way / St. Andrew’s</strong> if you would hide the sign</td><td class="n">10 m</td><td>Keep clear</td></tr>
+      <tr><td>Before St. Andrew’s Cross — <strong>in</strong> built-up area</td><td class="n">5 m</td><td>Parking</td></tr>
+      <tr><td>Before St. Andrew’s Cross — <strong>outside</strong> built-up area</td><td class="n">50 m</td><td>Parking</td></tr>
+      <tr><td>To solid lane edge line when parked on the right</td><td class="n">3 m</td><td>Lane stays usable</td></tr>
+      <tr><td>Stop at bus stop without blocking buses</td><td class="n">≤ 3 min</td><td>Longer = parked</td></tr>
+      <tr><td>“Parked” means</td><td class="n">&gt; 3 min</td><td>or you leave the vehicle</td></tr>
+    </table>
+    <div class="grid">
+      <div class="box do"><h3>Do</h3><ul>
+        <li>Use <strong>8 m</strong> when a cycle path runs beside the road</li>
+        <li>Use <strong>10 m</strong> so lights / priority signs stay visible</li>
+      </ul></div>
+      <div class="box dont"><h3>Don’t</h3><ul>
+        <li>Mix up 5 / 8 / 15 / 10</li>
+        <li>Mix up St. Andrew’s <strong>5 m in town</strong> vs <strong>50 m out of town</strong></li>
+      </ul></div>
+    </div>
+    <div class="mem">Zebra &amp; junction 5 · cycle path 8 · bus stop 15 · hide sign/light 10 · rails 5 in / 50 out</div>
+  </section>
+
+  <section id="loads">
+    <h2>B. Loads &amp; projections (car)</h2>
+    <table>
+      <tr><th>What</th><th class="n">Number</th><th>Action</th></tr>
+      <tr><td>Rear overhang <strong>without</strong> marker</td><td class="n">≤ 1 m</td><td>Over 1 m beyond rear reflectors → <strong>must mark</strong></td></tr>
+      <tr><td>Rear overhang labelled, trip <strong>≤ 100 km</strong></td><td class="n">≤ 3 m</td><td>Mark correctly</td></tr>
+      <tr><td>Rear overhang labelled, trip <strong>&gt; 100 km</strong></td><td class="n">≤ 1.5 m</td><td>Mark correctly</td></tr>
+      <tr><td>Front overhang allowed only if load is high enough</td><td class="n">above 2.50 m</td><td>then max <strong>50 cm</strong> forward</td></tr>
+      <tr><td>Front overhang below 2.50 m height</td><td class="n">0</td><td>Not allowed</td></tr>
+      <tr><td>Side overhang in darkness / bad visibility</td><td class="n">&gt; 40 cm</td><td>White light front + red light rear</td></tr>
+      <tr><td>Red light marking rear-projecting load</td><td class="n">≤ 1.50 m</td><td>Max height above roadway</td></tr>
+      <tr><td>Darkness + rear &gt; 1 m</td><td class="n">—</td><td>Red light <strong>and</strong> red reflector</td></tr>
+    </table>
+    <div class="grid">
+      <div class="box do"><h3>Do</h3><ul>
+        <li>Secure so nothing slides under braking</li>
+        <li>Remember: front = <strong>high + short</strong> (2.50 m / 50 cm)</li>
+      </ul></div>
+      <div class="box dont"><h3>Don’t</h3><ul>
+        <li>Project forward below 2.50 m height</li>
+        <li>Use 3 m rear overhang on trips over 100 km</li>
+      </ul></div>
+    </div>
+    <div class="mem">Rear: mark &gt;1 m · ≤100 km → 3 m · &gt;100 km → 1.5 m. Front: only above 2.50 m, max 50 cm. Side dark: &gt;40 cm → lights.</div>
+  </section>
+
+  <section id="distance">
+    <h2>C. Following distance &amp; braking</h2>
+    <table>
+      <tr><th>Rule</th><th class="n">Number / formula</th></tr>
+      <tr><td>Outside built-up areas</td><td class="n">½ speedo in metres</td></tr>
+      <tr><td>In town ~50 km/h</td><td class="n">~15 m / 3 car lengths</td></tr>
+      <tr><td>Universal check</td><td class="n">2-second gap</td></tr>
+      <tr><td>Reaction (~1 s)</td><td class="n">speed÷10 × 3</td></tr>
+      <tr><td>Normal braking</td><td class="n">(speed÷10)²</td></tr>
+      <tr><td>Stopping</td><td class="n">reaction + braking</td></tr>
+      <tr><td>Evasive braking</td><td class="n">normal ÷ 2</td></tr>
+      <tr><td>Speed 50 → 100</td><td class="n">braking ×4 · reaction ×2</td></tr>
+      <tr><td>Fog ~50 m view</td><td class="n">~50 km/h</td></tr>
+    </table>
+  </section>
+
+  <section id="alcohol">
+    <h2>D. Alcohol</h2>
+    <table>
+      <tr><th>Who / what</th><th class="n">Number</th></tr>
+      <tr><td>Under 21</td><td class="n">0.0</td></tr>
+      <tr><td>Probation period</td><td class="n">0.0</td></tr>
+      <tr><td>~1.0‰ to clear (exam thumb)</td><td class="n">~10 hours</td></tr>
+    </table>
+  </section>
+
+  <section id="breakdown">
+    <h2>E. Breakdown, towing, motorway</h2>
+    <table>
+      <tr><th>Situation</th><th class="n">Number</th></tr>
+      <tr><td>Warning triangle (fast road / motorway)</td><td class="n">~100 m</td></tr>
+      <tr><td>Max gap while towing</td><td class="n">5 m</td></tr>
+      <tr><td>Recommended Autobahn speed (cars/motorbikes)</td><td class="n">130 km/h</td></tr>
+      <tr><td>Min performance to use Autobahn</td><td class="n">&gt; 60 km/h</td></tr>
+      <tr><td>Indicate before exit (typical)</td><td class="n">~300 m</td></tr>
+      <tr><td>Rear fog lamp allowed</td><td class="n">visibility &lt; 50 m</td></tr>
+    </table>
+  </section>
+
+  <section class="drill" id="drill">
+    <h2>2-minute drill — say out loud</h2>
+    <ol>
+      <li>Zebra / junction <strong>5 m</strong> · with cycle path <strong>8 m</strong> · bus stop <strong>15 m</strong></li>
+      <li>Hide light or Stop/Give-way: <strong>10 m</strong></li>
+      <li>St. Andrew’s: <strong>5 m</strong> in town · <strong>50 m</strong> out of town</li>
+      <li>Rear load: mark over <strong>1 m</strong> · <strong>3 m</strong> if ≤100 km · <strong>1.5 m</strong> if &gt;100 km</li>
+      <li>Front load: only above <strong>2.50 m</strong>, max <strong>50 cm</strong></li>
+      <li>Side dark: over <strong>40 cm</strong> → lights · red marker ≤ <strong>1.50 m</strong> high</li>
+      <li>Gap: <strong>½ speedo</strong> out of town · <strong>15 m</strong> in town · triangle <strong>100 m</strong></li>
+      <li>Alcohol under 21 / probation: <strong>0.0</strong> · 1.0‰ ≈ <strong>10 h</strong></li>
+    </ol>
+  </section>
+
+  <p class="links">
+    Also: <a href="./QUICK_REFRESH.html">Quick Refresh (DO/DON’T)</a> ·
+    <a href="../START_HERE.md">Start here</a> ·
+    Markdown: <a href="./NUMBERS_TO_MEMORISE.md">NUMBERS_TO_MEMORISE.md</a>
+  </p>
+  <footer>Figures taken from the official-style question bank answers in this repo.</footer>
+</div>
+</body>
+</html>
