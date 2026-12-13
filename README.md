@@ -2,6 +2,23 @@
 
 German driving theory, grouped by real situations, **with pictures**.
 
+## 1. From when / until when (this question bank)
+
+**TÜV last updated the official questions: 1 April 2025.**  
+**Rely on this pack: 1 April 2025 → 31 March 2027.**  
+**From 1 April 2027:** new TÜV questions expected — check again.
+
+| | Date |
+|--|------|
+| TÜV last catalog update | **1 April 2025** |
+| No further official update | Oct 2025, Apr 2026, Oct 2026 |
+| Safe for your exam | **until 31 March 2027** |
+| Next expected TÜV update | **1 April 2027** |
+
+More detail: [CATALOG_STAND.md](./CATALOG_STAND.md)
+
+---
+
 ## Follow this path
 
 ```
@@ -15,8 +32,6 @@ START_HERE  →  pick a topic below  →  study  →  tick roadmap
 | 3 | **Any topic below** (click) |
 
 Method: [HOW_TO_REVISE.md](./HOW_TO_REVISE.md)
-
-**Catalog age / until when these questions match the exam:** [CATALOG_STAND.md](./CATALOG_STAND.md)
 
 ### Revision (read this to refresh fast)
 
