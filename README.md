@@ -16,6 +16,8 @@ START_HERE  →  pick a topic below  →  study  →  tick roadmap
 
 Method: [HOW_TO_REVISE.md](./HOW_TO_REVISE.md)
 
+**Catalog age / until when these questions match the exam:** [CATALOG_STAND.md](./CATALOG_STAND.md)
+
 ### Revision (read this to refresh fast)
 
 | File | Use |
